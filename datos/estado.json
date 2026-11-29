@@ -1,213 +1,5 @@
 {
 "vistos": {
-"fec06fe2389e5c09": "2026-11-22T08:10:48+00:00",
-"37db8a3823b334e1": "2026-11-22T08:10:48+00:00",
-"3b8fbe3934b316d0": "2026-11-22T08:10:48+00:00",
-"85ee4b3ff6df75e9": "2026-11-22T08:10:48+00:00",
-"a401e71afd532dfb": "2026-11-22T08:10:48+00:00",
-"5c813b5beab1f163": "2026-11-22T08:10:48+00:00",
-"78d20b5d159cfc43": "2026-11-22T08:10:48+00:00",
-"c4ef01f6c654aa9e": "2026-11-22T08:10:48+00:00",
-"72b0805ac530b5d1": "2026-11-22T08:10:48+00:00",
-"94a0e36e7e3a7725": "2026-11-22T08:10:48+00:00",
-"f2d6fb4214973d1d": "2026-11-22T08:10:48+00:00",
-"add27d14c092f926": "2026-11-22T08:10:48+00:00",
-"72aceb95c6c04f06": "2026-11-22T08:10:48+00:00",
-"b88eaa195655c8bc": "2026-11-22T08:10:48+00:00",
-"ff334ca82cebef54": "2026-11-22T08:10:48+00:00",
-"8bc069ed9d625afd": "2026-11-22T08:10:48+00:00",
-"d798d387bae23d73": "2026-11-22T08:10:48+00:00",
-"f7be84d8f68b91e9": "2026-11-22T08:10:48+00:00",
-"8537fd4193e18397": "2026-11-22T08:10:48+00:00",
-"c2292b9ccb5b681e": "2026-11-22T08:10:48+00:00",
-"9e01721e40796eb2": "2026-11-22T08:10:48+00:00",
-"2d46bbeea295e939": "2026-11-22T08:10:48+00:00",
-"e4f750d3acb3ac89": "2026-11-22T08:10:48+00:00",
-"8221c0161cd0eea6": "2026-11-22T08:10:48+00:00",
-"19699a0642030dc3": "2026-11-22T08:10:48+00:00",
-"46f91ca03276f0c2": "2026-11-22T08:10:48+00:00",
-"eafc1cf06fefd62d": "2026-11-22T08:10:48+00:00",
-"1fe7de18031679cb": "2026-11-22T08:10:48+00:00",
-"7dbfa20e6e562108": "2026-11-22T08:10:48+00:00",
-"55ed31b810bc5c11": "2026-11-22T08:10:48+00:00",
-"0fc922254bfeb7b6": "2026-11-22T08:10:48+00:00",
-"13a44a5644d5b7ec": "2026-11-22T08:10:48+00:00",
-"7f8bceec9568a74a": "2026-11-22T08:10:48+00:00",
-"28e9979bcb60c1a2": "2026-11-22T08:10:48+00:00",
-"8e1ded6a6063c545": "2026-11-22T08:10:48+00:00",
-"9f21f7d0af9901a4": "2026-11-22T08:10:48+00:00",
-"ffb56198f0ff1921": "2026-11-22T08:10:48+00:00",
-"89f316c159653a66": "2026-11-22T08:10:48+00:00",
-"069542219ba633aa": "2026-11-22T08:10:48+00:00",
-"8f93cb3d5e370acc": "2026-11-22T08:10:48+00:00",
-"0379addf3e06a84a": "2026-11-22T08:10:48+00:00",
-"55b551871d45f87a": "2026-11-22T08:10:48+00:00",
-"358d0503b17c6ea7": "2026-11-22T08:10:48+00:00",
-"8672b938356d2afd": "2026-11-22T08:10:48+00:00",
-"b6ec1c6200be0b7f": "2026-11-22T08:10:48+00:00",
-"b45f10e0e7607b70": "2026-11-22T08:10:48+00:00",
-"c075f67826c91794": "2026-11-22T08:10:48+00:00",
-"88129094c0bf509e": "2026-11-22T08:10:48+00:00",
-"eb1b10aad1c1dbac": "2026-11-22T08:10:48+00:00",
-"112644805c2fbcba": "2026-11-22T08:10:48+00:00",
-"06c67f6bbaf8a067": "2026-11-22T08:10:48+00:00",
-"2ce09e58d6e91101": "2026-11-22T08:10:48+00:00",
-"e1ad2467794c6a26": "2026-11-22T08:10:48+00:00",
-"5d6b624a83ed8edd": "2026-11-22T08:10:48+00:00",
-"7f88a4eaedeeccb9": "2026-11-22T08:10:48+00:00",
-"4fb9d4e665be209b": "2026-11-22T08:10:48+00:00",
-"cb5a560668baf871": "2026-11-22T08:10:48+00:00",
-"5bdd4db9857ce330": "2026-11-22T08:10:48+00:00",
-"4b2c08ff870d4689": "2026-11-22T08:10:48+00:00",
-"ebce32f3487f3fcf": "2026-11-22T08:10:48+00:00",
-"b3ac08688450e423": "2026-11-22T08:10:48+00:00",
-"96b6eda3323dee58": "2026-11-22T08:10:48+00:00",
-"f2ae2acf472ed3d3": "2026-11-22T08:10:48+00:00",
-"29f4c70fe15897c9": "2026-11-22T08:10:48+00:00",
-"ed94976a161b4af8": "2026-11-22T08:10:48+00:00",
-"44bd1735a73d62e8": "2026-11-22T08:10:48+00:00",
-"5bc0c3fdf1ee05cb": "2026-11-22T08:10:48+00:00",
-"f16c3d22dd936e1f": "2026-11-22T08:10:48+00:00",
-"5ab71d09630f96da": "2026-11-22T08:10:48+00:00",
-"c7ee02c82573f78d": "2026-11-22T08:10:48+00:00",
-"51832334c02ea3b8": "2026-11-22T08:10:48+00:00",
-"fa8e532e1ac047a5": "2026-11-22T08:10:48+00:00",
-"8c14850f5186f88b": "2026-11-22T08:10:48+00:00",
-"5f39a4ceb836e11f": "2026-11-22T08:10:48+00:00",
-"97726f0abc9afe82": "2026-11-22T08:10:48+00:00",
-"b1c0d15748f8d105": "2026-11-22T08:10:48+00:00",
-"847c530c36a6b4aa": "2026-11-22T08:10:48+00:00",
-"043e1244277d15aa": "2026-11-22T08:10:48+00:00",
-"1718040ae6423339": "2026-11-22T08:10:48+00:00",
-"5f33e0e9cc08cd7a": "2026-11-22T08:10:48+00:00",
-"adb17bf50d456db1": "2026-11-22T08:10:48+00:00",
-"9fcd17ca9edf70d2": "2026-11-22T08:10:48+00:00",
-"8f6f2f8b41cb3207": "2026-11-22T08:10:48+00:00",
-"83e3f1539952b253": "2026-11-22T08:10:48+00:00",
-"367569673ca510c0": "2026-11-22T08:10:48+00:00",
-"4e6f9e0ed691c994": "2026-11-22T08:10:48+00:00",
-"e2cb7da3da031802": "2026-11-22T08:10:48+00:00",
-"9fa809edbf6fab52": "2026-11-22T08:10:48+00:00",
-"e821626a1b35fc41": "2026-11-22T08:10:48+00:00",
-"c939de09f08805f1": "2026-11-22T08:10:48+00:00",
-"740d2574b482fa37": "2026-11-22T08:10:48+00:00",
-"56666993cf1a090a": "2026-11-22T08:10:48+00:00",
-"cb501a0f9d74a516": "2026-11-22T08:10:48+00:00",
-"f203aaebda952d0e": "2026-11-22T08:10:48+00:00",
-"d1260ac97340eb95": "2026-11-22T08:10:48+00:00",
-"56b2580b501cd175": "2026-11-22T08:10:48+00:00",
-"b77f4d361973888d": "2026-11-22T08:10:48+00:00",
-"f5da28f442732d6f": "2026-11-22T08:10:48+00:00",
-"622a12b88bd7d893": "2026-11-22T08:10:48+00:00",
-"90224fe2344fabdc": "2026-11-22T08:10:48+00:00",
-"b9808c7009b1ae3d": "2026-11-22T08:10:48+00:00",
-"b1afd2f8788f5ebe": "2026-11-22T08:10:48+00:00",
-"30c136b996f707cc": "2026-11-22T08:10:48+00:00",
-"221f7715e87b5149": "2026-11-22T08:10:48+00:00",
-"a0026ade2474a78b": "2026-11-22T08:10:48+00:00",
-"bd7e6b5ed784ee40": "2026-11-22T08:10:48+00:00",
-"9f455fe16ad154c1": "2026-11-22T08:10:48+00:00",
-"5538e0e6663f8fe7": "2026-11-22T08:10:48+00:00",
-"3cbedc0c1865658e": "2026-11-22T08:10:48+00:00",
-"cd7294363d11fdf8": "2026-11-22T08:10:48+00:00",
-"67dfbb35d7319962": "2026-11-22T08:10:48+00:00",
-"2af3bd5a69f55282": "2026-11-22T08:10:48+00:00",
-"d1d3d2bb85bd02d9": "2026-11-22T08:10:48+00:00",
-"3cc5c319384e0ff7": "2026-11-22T08:10:48+00:00",
-"87561afedddde131": "2026-11-22T08:10:48+00:00",
-"96cab0439af9a8e1": "2026-11-22T08:10:48+00:00",
-"c966382c5a0a8480": "2026-11-22T08:10:48+00:00",
-"078aea32f11b9c69": "2026-11-22T08:10:48+00:00",
-"bf85c2bced8bbd98": "2026-11-22T08:10:48+00:00",
-"0d62a761b750c4f7": "2026-11-22T08:10:48+00:00",
-"7f30f353fa1f8dcc": "2026-11-22T08:10:48+00:00",
-"811567f656591ee0": "2026-11-22T08:10:48+00:00",
-"841b8b9ccb43a3a8": "2026-11-22T08:10:48+00:00",
-"99708d0c6a327dd3": "2026-11-22T08:10:48+00:00",
-"14bf971d3ccde778": "2026-11-22T08:10:48+00:00",
-"b16b0ff0aadb83bd": "2026-11-22T08:10:48+00:00",
-"48be8c7490fb9522": "2026-11-22T08:10:48+00:00",
-"784e155cda23bb16": "2026-11-22T08:10:48+00:00",
-"ceaeaadad4f2960c": "2026-11-22T08:10:48+00:00",
-"752ba59e5ef2ad5a": "2026-11-22T08:10:48+00:00",
-"a214490aa26448a5": "2026-11-22T08:10:48+00:00",
-"39306149ffcc56a1": "2026-11-22T08:10:48+00:00",
-"e4343df00195e0fb": "2026-11-22T08:10:48+00:00",
-"6fc1d5096988094b": "2026-11-22T08:10:48+00:00",
-"1dfe950339113861": "2026-11-22T08:10:48+00:00",
-"9441179de7c2ec66": "2026-11-22T08:10:48+00:00",
-"c24a91bf6af0633f": "2026-11-22T08:10:48+00:00",
-"feb945dd81d6639f": "2026-11-22T08:10:48+00:00",
-"be14dc5de0aac211": "2026-11-22T08:10:48+00:00",
-"211b03c150167e58": "2026-11-22T08:10:48+00:00",
-"94d7f93028cbe5cd": "2026-11-22T08:10:48+00:00",
-"6d21066fe65bc745": "2026-11-22T08:10:48+00:00",
-"b1cdb4caaca81537": "2026-11-22T08:10:48+00:00",
-"63dd789cd7be4e15": "2026-11-22T08:10:48+00:00",
-"9a07ec10cdc3e207": "2026-11-22T08:10:48+00:00",
-"a9f13392a6b541a5": "2026-11-22T08:10:48+00:00",
-"d2d8c8cc8fbbe231": "2026-11-22T08:10:48+00:00",
-"e8bd32eff2daf496": "2026-11-22T08:10:48+00:00",
-"d025542009afd4e8": "2026-11-22T08:10:48+00:00",
-"9dffc9d4d4bc07fe": "2026-11-22T08:10:48+00:00",
-"fe14ffe9f3edf4f6": "2026-11-22T08:10:48+00:00",
-"1c17d64dfa35c8e6": "2026-11-22T08:10:48+00:00",
-"860e26f8574b0c1f": "2026-11-22T08:10:48+00:00",
-"75c46b29c4822665": "2026-11-22T08:10:48+00:00",
-"63f47911cb2a82ef": "2026-11-22T08:10:48+00:00",
-"787820bb51d0fafd": "2026-11-22T08:10:48+00:00",
-"638742bdb6973c58": "2026-11-22T08:10:48+00:00",
-"3273d480aa471c44": "2026-11-22T08:10:48+00:00",
-"2330bd05db640896": "2026-11-22T08:10:48+00:00",
-"30dd30a8ffe6b6e5": "2026-11-22T08:10:48+00:00",
-"c9610ea32757f08f": "2026-11-22T08:10:48+00:00",
-"34f6dd2128865e5e": "2026-11-22T08:10:48+00:00",
-"6a39de48f6f568aa": "2026-11-22T08:10:48+00:00",
-"b1585d5341d97142": "2026-11-22T08:10:48+00:00",
-"81d3d1798c897dfe": "2026-11-22T08:10:48+00:00",
-"1b14d9cf57eabb1a": "2026-11-22T08:10:48+00:00",
-"a0182f7eb6712ae5": "2026-11-22T08:10:48+00:00",
-"7392873fc27182bb": "2026-11-22T08:10:48+00:00",
-"fd0d8761d568d0e5": "2026-11-22T08:10:48+00:00",
-"47365f91f41b94f4": "2026-11-22T08:10:48+00:00",
-"3303fba74900e85a": "2026-11-22T08:10:48+00:00",
-"7b021fdd282055ee": "2026-11-22T08:10:48+00:00",
-"d58f44259887615a": "2026-11-22T08:10:48+00:00",
-"fdf2503a665695dd": "2026-11-22T08:10:48+00:00",
-"7eff43e1ac5c552e": "2026-11-22T08:10:48+00:00",
-"cab744ef5ba5dcfc": "2026-11-22T08:10:48+00:00",
-"5956911013c0803b": "2026-11-22T08:10:48+00:00",
-"d38f481f239dc185": "2026-11-22T08:10:48+00:00",
-"09cd870950eeb19c": "2026-11-22T08:10:48+00:00",
-"f0e255710af554fa": "2026-11-22T08:10:48+00:00",
-"ab728426894fd958": "2026-11-22T08:10:48+00:00",
-"02df9c42bb2fb56f": "2026-11-22T08:10:48+00:00",
-"ca9492cb60d03d20": "2026-11-22T08:10:48+00:00",
-"c25f596d564a0451": "2026-11-22T08:10:48+00:00",
-"6100f7054f9316b6": "2026-11-22T08:10:48+00:00",
-"6eef5785965c2f39": "2026-11-22T08:10:48+00:00",
-"a690cc07b30f6134": "2026-11-22T08:10:48+00:00",
-"218c7741c571c758": "2026-11-22T08:10:48+00:00",
-"fb5159396222a11f": "2026-11-22T08:10:48+00:00",
-"f945e471e20f02ad": "2026-11-22T08:10:48+00:00",
-"3d6db81049c00ba7": "2026-11-22T08:10:48+00:00",
-"f677564a7c9efd75": "2026-11-22T08:10:48+00:00",
-"25f25268dad9ba3c": "2026-11-22T08:10:48+00:00",
-"c34c5bb2ea4d4105": "2026-11-22T08:10:48+00:00",
-"77e9be14efa22e91": "2026-11-22T08:10:48+00:00",
-"7905ae036a9cacbc": "2026-11-22T08:10:48+00:00",
-"4b0e6bbecfb17819": "2026-11-22T08:10:48+00:00",
-"d20fa9e1192f8957": "2026-11-22T08:10:48+00:00",
-"b7ca875885a5af06": "2026-11-22T08:10:48+00:00",
-"2a268498e3b20245": "2026-11-22T08:10:48+00:00",
-"d9a3aa7e6f286eba": "2026-11-22T08:10:48+00:00",
-"cf8de3107a79f4e3": "2026-11-22T08:10:48+00:00",
-"923c592e1939bc0b": "2026-11-22T08:10:48+00:00",
-"3ebc1a952eb02c3c": "2026-11-22T08:10:48+00:00",
-"27b566e6fd4cface": "2026-11-22T08:10:48+00:00",
-"28dd1b0c36047f47": "2026-11-22T08:10:48+00:00",
-"d4904c696c57cc83": "2026-11-22T08:10:48+00:00",
-"7467106f1f985cef": "2026-11-22T08:10:48+00:00",
 "4b1ef209a99b5197": "2026-11-22T16:22:59+00:00",
 "5969f3b5c0d379d5": "2026-11-22T16:22:59+00:00",
 "a8dd2a29f09340fa": "2026-11-22T16:22:59+00:00",
@@ -14023,135 +13815,146 @@
 "531cbf6128ffef22": "2026-11-29T01:38:10+00:00",
 "da8c4c31a5cebe05": "2026-11-29T01:38:10+00:00",
 "a494bcdb9f10960f": "2026-11-29T01:38:10+00:00",
-"3ddc507f6316c673": "2026-11-29T01:38:10+00:00"
+"3ddc507f6316c673": "2026-11-29T01:38:10+00:00",
+"54605211e10b71b6": "2026-11-29T09:26:22+00:00",
+"0407d3c3e4b75dff": "2026-11-29T09:26:22+00:00"
 },
 "salud": {
 "gnews:Santander -\"Banco Santander\" -Botín -Colombia -Bucaramanga": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Santander%20-%22Banco%20Santander%22%20-Bot%C3%ADn%20-Colombia%20-Bucaramanga%20when%3A1d&hl=es&gl=ES&cei"
 },
 "gnews:Cantabria": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Cantabria%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews:(concentración OR manifestación OR protesta OR huelga OR convocatoria) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28concentraci%C3%B3n%20OR%20manifestaci%C3%B3n%20OR%20protesta%20OR%20huelga%20OR%20convocatoria%29%20%2"
 },
 "gnews:(incendio OR accidente OR corte OR cortada OR evacuación OR temporal) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28incendio%20OR%20accidente%20OR%20corte%20OR%20cortada%20OR%20evacuaci%C3%B3n%20OR%20temporal%29%20%28S"
 },
 "gnews:(elecciones OR mitin OR candidato OR candidata OR encuesta) Cantabria": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28elecciones%20OR%20mitin%20OR%20candidato%20OR%20candidata%20OR%20encuesta%29%20Cantabria%20when%3A1d&h"
 },
 "gnews:site:elfaradio.com": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aelfaradio.com%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews:site:eldiariomontanes.es": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aeldiariomontanes.es%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews:site:ifomo.es": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=site%3Aifomo.es%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews-nac:\"huelga general\"": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22huelga%20general%22%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews-nac:\"elecciones generales\" (\"29 de noviembre\" OR 29N)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%22elecciones%20generales%22%20%28%2229%20de%20noviembre%22%20OR%2029N%29%20when%3A1d&hl=es&gl=ES&ceid=ES"
 },
 "gnews-nac:huelga (Renfe OR Adif OR ALSA OR transportistas OR \"controladores aéreos\" OR Aena)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=huelga%20%28Renfe%20OR%20Adif%20OR%20ALSA%20OR%20transportistas%20OR%20%22controladores%20a%C3%A9reos%22%"
 },
 "gnews-nac:(aviso OR alerta) AEMET (Cantábrico OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28aviso%20OR%20alerta%29%20AEMET%20%28Cant%C3%A1brico%20OR%20Cantabria%29%20when%3A1d&hl=es&gl=ES&ceid=E"
 },
 "rss:https://www.elfaradio.com/feed/": {
 "fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"ultimo_ok": "2026-11-29T09:26:22+00:00"
 },
 "gdelt:(Santander OR Cantabria) sourcelang:spanish": {
-"fallos": 3,
+"fallos": 4,
 "ultimo_ok": "2026-11-28T03:52:02+00:00",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Santander+OR+Cantabria%29+sourcelang%3Aspanish&mode=artlist&format=json&maxrecords=75&times"
 },
 "reddit:cantabria": {
-"fallos": 37,
+"fallos": 38,
 "ultimo_ok": "2026-11-17T09:45:20+00:00",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/cantabria/new/.rss",
 "avisado": true
 },
 "mastodon:mastodon.social/santander": {
 "fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"ultimo_ok": "2026-11-29T09:26:22+00:00"
 },
 "mastodon:mastodon.social/cantabria": {
 "fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"ultimo_ok": "2026-11-29T09:26:22+00:00"
 },
 "gnews:(CCOO OR UGT OR \"Comisiones Obreras\" OR CGT OR CNT OR CSIF) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28CCOO%20OR%20UGT%20OR%20%22Comisiones%20Obreras%22%20OR%20CGT%20OR%20CNT%20OR%20CSIF%29%20%28Santander%"
 },
 "gnews:(\"extrema derecha\" OR ultraderecha OR neonazi OR falange OR \"extrema izquierda\" OR antifascista OR antifa) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22extrema%20derecha%22%20OR%20ultraderecha%20OR%20neonazi%20OR%20falange%20OR%20%22extrema%20izquierd"
 },
 "gnews:(Vox OR PRC OR \"Partido Regionalista\" OR PSOE OR \"Partido Popular\" OR Podemos OR Sumar OR \"Izquierda Unida\") Cantabria (mitin OR acto OR campaña OR concentración)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Vox%20OR%20PRC%20OR%20%22Partido%20Regionalista%22%20OR%20PSOE%20OR%20%22Partido%20Popular%22%20OR%20P"
 },
 "gnews:(disturbios OR altercados OR \"cargas policiales\" OR enfrentamientos) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28disturbios%20OR%20altercados%20OR%20%22cargas%20policiales%22%20OR%20enfrentamientos%29%20%28Santander"
 },
 "gnews-nac:(CCOO OR UGT) (huelga OR movilización OR manifestación OR \"huelga general\")": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28CCOO%20OR%20UGT%29%20%28huelga%20OR%20movilizaci%C3%B3n%20OR%20manifestaci%C3%B3n%20OR%20%22huelga%20g"
 },
 "gnews:(ETA OR \"kale borroka\" OR borroka OR abertzale OR \"ongi etorri\" OR \"enaltecimiento del terrorismo\") (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28ETA%20OR%20%22kale%20borroka%22%20OR%20borroka%20OR%20abertzale%20OR%20%22ongi%20etorri%22%20OR%20%22e"
 },
 "gnews-nac:(\"kale borroka\" OR borroka OR sabotaje OR \"ongi etorri\" OR \"cócteles molotov\" OR \"enaltecimiento del terrorismo\") (Euskadi OR \"País Vasco\" OR Bilbao OR Donostia OR \"San Sebastián\" OR Vitoria OR Navarra OR Pamplona)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28%22kale%20borroka%22%20OR%20borroka%20OR%20sabotaje%20OR%20%22ongi%20etorri%22%20OR%20%22c%C3%B3cteles"
 },
 "gnews-nac:(ETA OR \"presos de ETA\") (homenaje OR \"ongi etorri\" OR atentado OR aniversario OR víctimas)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28ETA%20OR%20%22presos%20de%20ETA%22%29%20%28homenaje%20OR%20%22ongi%20etorri%22%20OR%20atentado%20OR%20"
 },
 "gnews:(Francia OR francesa OR franceses OR \"chalecos amarillos\") (concentración OR convocatoria OR solidaridad OR manifestación OR protesta) (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28Francia%20OR%20francesa%20OR%20franceses%20OR%20%22chalecos%20amarillos%22%29%20%28concentraci%C3%B3n%"
 },
 "gnews-nac:(solidaridad OR concentración OR convocatoria OR manifestación) (Francia OR \"estudiantes franceses\" OR \"juventud francesa\" OR \"chalecos amarillos\") (Madrid OR Barcelona OR Bilbao OR Oviedo OR Gijón OR Valladolid OR Zaragoza OR Valencia OR Sevilla OR España)": {
-"fallos": 0,
-"ultimo_ok": "2026-11-29T01:38:10+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-11-29T01:38:10+00:00",
+"error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=%28solidaridad%20OR%20concentraci%C3%B3n%20OR%20convocatoria%20OR%20manifestaci%C3%B3n%29%20%28Francia%20"
 }
 },
 "titulos": [
-[
-[
-"analis",
-"cuatro",
-"debate",
-"electo",
-"ganado",
-"quien",
-"rtve",
-"segun"
-],
-"2026-11-27T03:49:23+00:00"
-],
 [
 [
 "29n",
@@ -24693,700 +24496,21 @@
 "vamos"
 ],
 "2026-11-29T01:38:10+00:00"
+],
+[
+[
+"comput",
+"medios",
+"social"
+],
+"2026-11-29T09:26:22+00:00"
 ]
 ],
-"ultimo_item": "2026-11-29T01:38:10+00:00",
-"ultimo_resumen": "2026-11-28T20:36:44+00:00",
-"pendientes": [
-{
-"titulo": "El Ateneo de Santander programa cine, literatura, arquitectura e historia",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZHM2bTVENG9yQ19tX0s5MUlhOXFma2JNeUJrTlJ5WUJwTVFyOE1iMFNjcVZ0bnlyZ0FCRGhLMmE0TkVwN2NPSVlsX1F1VXJfVi1sRTd5WHRKSzBLV3dSQXd1NjI0eXBwckE1ZEdoa3JVWTZMMk82V01nTXZyMUFvZmUxMXZRSUp2NlZmbE13cDZDN0NnOG50X2liR01JZnp5Z1pWLXkzOEhFTUZPS1pGcTR1c3BYQUZ3Qlh5U09EcU4zT3Exc3JkR1NreVpIbkRDcV9aQWY2dVllYmRMY3BxM0N1MkrSAeoBQVVfeXFMT215bDJlSW5nQ0tEbFotdEtVZ2JMWEJqZHdwS19DRUtuREZMTVNOSE5WeUctbUZ5WHlnUDc0LV94SHpLb2c3WUFpd2ZURUtZaUE2cDd4SUg5RDc4b0JHVTJEXzhUOWdYN3ZtdXkxZnBmOW1FbXQtX2kxenZGdC1sdGZ1RHpWRk93d1NkaUwxT3hTTWJtbEJRRmxzb28xMEFqNFNyVDB0QkZJTTJwTnBuV1FxbUNRdjI2LXYzSlBkWjhWYU94OE1vM1FfYTF3dVM0WkI4Tlk0REFLeExUMklfRlZsdkc4QWRHWFhR?oc=5",
-"fuente": "Ifomo Noticias 24h",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Felipe Piña (PRC) pide a los santanderinos que usen Red Santander, su espacio de escucha y participación",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWnZPRVdXOENSYkJWSlNCLUYxWnAwaVVzMUN6d1NGMzJRckJrMU5HcmNJQVJYXzZCbEZ6RmFJazJBZTk5NVItVlZIX2FJdUpRT1o3UUVnMXNXcnNoZnc0UUZUZFl0VmZJSW5kT0tuaUZ1WUxuQU1ERDhBSHBLTXJPN2ppV3ZtV1VKUmFnTnZSZm9GdDdpbmFlTEpvRnpEQXlqQTRFN1pFZjQ5cXlVV01HSFhPQ2FqalRXY0hwN0RxalFVYnp6Q1N5R1RaMGpUUdIB0wFBVV95cUxNWV9WLVRidW1LS1VPelV1SThqaC1RbjNKWmprc2pJUlRGTmVmQWxrMWxCekhrWm5qQUZDOFJTaDdtNm5uTDVMQWQ1WTNiODNQemE5RkZneE5Kd0hNNXlhdGtiWVN3UVNUM0dzYVcwLXczaXlsbVVjYjhPeHBBZ1VfbHY0Ry13S2ZFM3RSaXFmM0QxM2JxdkFEb25HMkJTREE2OFJiX0ZaUFRsdU5UTFQwRTdoa005SmN0SFJHd3ROVFZYdUg3Q0FHUjI4blU3bWtQUWRn?oc=5",
-"fuente": "elDiario.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Gijón, Santander y San Sebastián recuperan los toros mientras A Coruña los elimina",
-"url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbi1XU2hYLTZhb000WmtpN0MzbzE1ZTgwS2tndkdZSlRVSnhBWGNKaXVjaUFpNDdGMDlpeHViNjdEX2NsLUxWbFBvU00tRFZubzJPaWVLTk1LbHNWRjk5TVFsZ09raTBSa19XbHoxYTJTOUJVVGE5ZVhnV2FmUC1Fc1JQZ09zWkpLZ1diWjF4Yk14MW0xY0FZTHp4bTVETHdQNm1lZngtVkhYRTJoaFVJS0l3S1BvYm1lcUFtWGoyeGtucXhxSk40X2dWTUdnVHhUOU42QXdiQkxJTlI0?oc=5",
-"fuente": "El Ideal Gallego",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Santander vs Deportivo Pronóstico",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX3pYUXBtLVl3czdyUXF6V1NiMFdXVi1GR2x2RTEwUGM1Nm5nc2ZuWkhNZUlCaHFsb3k0dno2Um9nS0ZxcnVSUnJwYWdQTUlDRlQwd21obUIta2ZrZXF2MGl1QlJjNTZ4eXNYYThLNHNBaDZiT2pNdXpLU2RFaThjQ3VzcURuaXIyWm83WXlCbDhScVlzbnQ5ak45azZ6YTNhNkRQX2Rhd0pLSklqZktfdHB1ZDJnanZ1N3VPc09MZ0VJUkU3WWNUZU9QSDZ1QQ?oc=5",
-"fuente": "Betfair",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Barcelona celebra la vigésimo primera edición de LOS40 Music Awards Santander 2026",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOT3Vuc1puQk9DcElfVUJDSklhWVBoaDNEbDR5N3FYajlXSjRISktKaGFTYlEwMmdNVW9ZTWhQeGUwVXJMejVKYlB3eEJTN0FQWGZTaHJUeTFueTlVMDVVU0IxeTBpSWtMc3V6WUxPZlpSYWlWNmhhdE4takkxQXZVVHc2MlBoXy1SNlpPT21GYllTd1gxTVR3RG9oN1REZ3FnOXc3U3UyVVV1eDhEaWdxQ0ZRWHVPWEE?oc=5",
-"fuente": "laparadoja.com.mx",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "El Racing de Santander remonta y derrota al Levante por 3-1",
-"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQakhoc0V6NWhQYjRabmtMVDNzZmQyVktpZnJib1BFNk50UnJ0MDRySDFNc19rRXdVWmZKQkFWR2xISkpwUzJSZG9EZnd3S0xUUmhiNm5GTDlOQ09IdkMxN2FaeW5neGt0VUU3a3N3R0dIcnhQcWh0QS1JYUpUMzNzX1BLeWU2TTNHN055Uk9YSE41bEdvYlJmQklpMVBRdTl0eHYxV3FRcHd0MWFJajZxaGpHdmRsZEt0RjNj?oc=5",
-"fuente": "KarloBag.eu",
-"temas": [
-"eventos"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "El Levante UD cae ante el Racing de Santander (1-3) y agrava su crisis con cinco jornadas sin ganar",
-"url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGs2Z0w0ODcyVXQxNVF2Vmd3NFF3YzcyT0wzX2hpclh3MlJfZHplb3lrOFR1UjFmRkRrWlNvekJwVUo3b280RENIZDFaRk9xeUM1TS1OLUd0Q1lRSm96U01IMThpWEQzS0JBRVlGUEpuNFd1QzRiNEZvczJaRHRlS2x2Um1LLUdONzR0bVFLM2JBYVViZndmQXk1VXcyOGU0ZGduVm5wQzdtSmpxa0g5eHdjam80M3RCbmxyV3pQSXNOa1RvQ1HSAcYBQVVfeXFMTkRrNmdMNDg3MlV0MTVRdlZndzRRd2M3Mk9MM19oaXJYdzJSX2R6ZW95azhUdVIxZkZEa1pTb3pCcFVKN29vNERDSGQxWkZPcXlDNU0tTi1HdENZUUpvelNNSDE4aVhEM0tCQUVZRlBKbjRXdUM0YjRGb3MyWkR0ZUtsdlJtSy1HTjc0dG1RSzNiQWFVYmZ3ZkF5NVV3MjhlNGRnblZucEM3bUpqcWtIOXh3Y2pvNDN0Qm5scld6UElzTmtUb0NR?oc=5",
-"fuente": "Official Press",
-"temas": [
-"eventos"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Con el pueblo de Barrancabermeja, Santander.",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85cjZ5cTc5cjRUdjlBUmo1MF9YS0lWTXVacUs0Mmx4MkV4YTVZdkhsOHp4TnUxWTFDWEdYWFluQlo4QWxEYUVtS2N3VDgyVmhzTk5SZXJLT0VXSDNwZkJvMUtGM1lIMEJkVHZHVWN3?oc=5",
-"fuente": "X",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Castro Urdiales ofrece talleres gratuitos para conciliar en Navidad",
-"url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdTB4cVRfNnlVbjN6Tmx6bF9kNkhjc28wZDNEUlR0bi1EdEFfaWtwMUR2aW9OZ0haVjMzZUZ5dUlQbWZwLVh5MFB5aEZaN3hmOUdjRU5IRTVabEdLWmhUN0pSWWJNaWdocGlsOWxPYUo5eVk0U2JvYVp6bU15MXJPeC1ORkxvQXZxOEhJME1GUEpTX3VVZnhFYnRfa1dWVzRHeENrcEYzdFF4RXBUcEhJTWZSS0hfZFNiaV9SYW1uQk84RzM1LUI4V0hpdU42RXI0TVZRc0hOalZlTmlzcjdScGFmNVE2bmFTWUF2TFdqYXQtZFd1QXdBajZNd05nQ09E0gGAAkFVX3lxTE11MHhxVF82eVVuM3pObHpsX2Q2SGNzbzBkM0RSVHRuLUR0QV9pa3AxRHZpb05nSFpWMzNlRnl1SVBtZnAtWHkwUHloRlo3eGY5R2NFTkhFNVpsR0taaFQ3SlJZYk1pZ2hwaWw5bE9hSjl5WTRTYm9hWnptTXkxck94LU5GTG9BdnE4SEkwTUZQSlNfdVVmeEVidF9rV1ZXNEd4Q2twRjN0UXhFcFRwSElNZlJLSF9kU2JpX1JhbW5CTzhHMzUtQjhXSGl1TjZFcjRNVlFzSE5qVmVOaXNyN1JwYWY1UTZuYVNZQXZMV2phdC1kV3VBd0FqNk13TmdDT0Q?oc=5",
-"fuente": "Ifomo Noticias 24h",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Suances programa cerca de 60 actividades navideñas",
-"url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQTlGelJYcF9OYU40RTBNaDUwZ3p0UHAxbUFKd1FoNWc3Tl8ycU0tX2JiekV6bG5QT1REcWlCdURIZTRvRmVkVUNaUGxycUNJMUQyU3pBMmdyM0M4c1FoMEVJRjUwTTEyX2U2dFEzX3NFVWg2NF9MYm5JeXlBWWZBdDlYSWVPUDNDMnNwNzcwcFFpaFZCbEZkOXJ2MmV1aWtfbVdWQnQxTTE3dmUzS0ZmcTBJaXh6cko3OEhDaHIyZi0xOXM3S2ZGM1NtQjNhS09HWEc1NzMwVWU5aHFuWHN2aUUxTkFGNEFvdUlwZGVrMGvSAfABQVVfeXFMT0E5RnpSWHBfTmFONEUwTWg1MGd6dFBwMW1BSndRaDVnN05fMnFNLV9iYnpFemxuUE9URHFpQnVESGU0b0ZlZFVDWlBscnFDSTFEMlN6QTJncjNDOHNRaDBFSUY1ME0xMl9lNnRRM19zRVVoNjRfTGJuSXl5QVlmQXQ5WEllT1AzQzJzcDc3MHBRaWhWQmxGZDlydjJldWlrX21XVkJ0MU0xN3ZlM0tGZnEwSWl4enJKNzhIQ2hyMmYtMTlzN0tmRjNTbUIzYUtPR1hHNTczMFVlOWhxblhzdmlFMU5BRjRBb3VJcGRlazBr?oc=5",
-"fuente": "Ifomo Noticias 24h",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "El alarmante historial del América con Luis Enrique Santander como árbitro",
-"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjlyRkl3eW1RYzRMZ1VGOGxpV2tiUEJBemRsMnFqQmZjd3A1cTgzaUNFT2pZLWxjaGFFNWJKWDVKbWViZE9ONGxxRm1jbXRYT2RaaVVjLTZqWmlqVEtKU25mRWhYdS0wN0RwcHJRbFNHemZYMENqSF9rUXNRd0RpYjBVMkd3dXphRFdLUkFjRk1ncWF6RGgxZU1jVzI1Q3phUk9uZFB5MVk2aDNISjZRUkQwT1FXZGdWeTRlM2Y0Z3N2bUcwcHNzeQ?oc=5",
-"fuente": "Récord",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Escritores que hablan de Santander",
-"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5kR2dmY1JzMjdyQ2tWRFJlcnlPaTdEMlVQQkRWeS13bzJrYXN4SllkWDNPdXUyTHYxYVp3RXNUTkNjcV9lM05vZzY0RFZOeDU5WGZsbzl3ZFhSQjdqQkhpdVA5WmZRaGFNYjNhY051MVhMbFFLLTV3LXRBU1HSAXxBVV95cUxOZEdnZmNSczI3ckNrVkRSZXJ5T2k3RDJVUEJEVnktd28ya2FzeEpZZFgzT3V1Mkx2MWFad0VzVE5DY3FfZTNOb2c2NERWTng1OVhmbG85d2RYUkI3akJIaXVQOVpmUWhhTWIzYWNOdTFYTGxRSy01dy10QVNR?oc=5",
-"fuente": "Paperblog",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "La Audiencia de Cantabria juzga tres casos de delitos sexuales contra menores la próxima semana",
-"url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOHhzamFBNTNYQzlyb0t0cDdOMGE1QjhiLXAzamwwTU15UkRKQTg5aEVLM1ZWU3I2MFBPV29lbVlyM0hzVFVRaF8zMTZOU3BURXBVUHJkQ1pNMnUyT2xvczJGcGpweElNS3dmc21sOFRoVzZZMTFDUTAyc0xUdGRsdHVSWUJabmNDYW0tQTNzaU0yVUxJM3U5UDFZeEJ0aC13WjNDUWRVNloyeGsxQjI4UGQzVnliZnEzTDZIbnc0VUF2ejhZR0xFZTlQcEFSQQ?oc=5",
-"fuente": "El Faradio",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "29N Cantabria, una quiniela electoral sin sorpresas: repaso histórico a los resultados en las generales",
-"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHlnZHQwSGVyVFd3dnRvTHpBWi1OUEtud0R2dkRTaWdLVlhqanV0WUxNZ2cyNThycXFrendmRWxKRF9TSi1tMkxCTlZyRUVVNkh5Tm1aRVJzLW00T2xJZmlqR0QyRjBJRnMxZjJwbnVNbENLcXIwV3M1OWZuQ3ZWRGZkUzdhNGgzQ3VUS3FLMmNIc3pjOXZIeWtfMV9sdmN1cmk2WVV3SzloNjFFLXAtSjBGbEprb05jd2JEbE1icFR5MXhON24ta3lR0gHPAUFVX3lxTE9ueDVmSkR2a3FrNVBTSmU3Y2FuanFZWlRNWnN5M3BIeFdYZzByZ0duUmVlMFA4T08xN0oyQ1dqaUZIc0gxczloRjdIcjBkOFZtTnp1di0ybGlQeGoxNThxRFVyMWhNOWZXUVJKLWVzNXRjYkpTa3p5ZGZaS1lFMjF0WmUtaEt4Yks4dEFnVHhvUDBxYkZpWVNVazk0RmNxQ1ZCbWJOeGVDWFdOeUU1WGVRMXQ5V0lGZ09ZbWxhcXRtUUtzM1Z3TlhWcjJxM0FWRQ?oc=5",
-"fuente": "elDiario.es",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Algunas claves, cifras y curiosidades ante las elecciones generales del 29N en Cantabria",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMjJCLWZRWGl0Q0VrLWkteHBGNlBSMzRlLWpLRUF6UjFBOTRvOXc1bnJQbVNlVHBFUkV1SXFSWHpocEhYcm12c1hiQmNPcWdGOVNDSGp1RS05TTd4ZUVVbGZiS1BTYXpYSG5XUGI3bEFJRzk5cmkzMXpXZkFfc3JpY1pDUnFQMFJnaG5YQ01YcHdPb2g4ZzRKcTN3TXk3R3FyX0R6NHpvLWFSLWxEMC1IMNIBtgFBVV95cUxOOGFRajg5aFNKVXgyRXJhQWttd3hSWHlNbkVQQ3BrWG0wNThVT2lWMXI1OE1WVFFPUVd0MnNTcHE3SkFTZzMweXdmSlVNaHRFS3EyZHVaaGJucFVORnFiLXU5UXd4enJxVzlYTzB3UUFTZGh2cC1xOFZ4MDJsSGNsWkx3VVl3WWYxRjlPbEI2dU5vbmJsLVR6V05JeXNDWDdqc0FsUTVvQ1Nac05JVFZ4b2k3b0pNZw?oc=5",
-"fuente": "elDiario.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "El Ayuntamiento de Castro Urdiales apuesta por el arte y la tecnología para facilitar la conciliación estas Navidades",
-"url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcHc2WDE1UVN1NXJXWkJ0OUVPNUttX0JXM3FzdGdxeWZ0OXpTYUQ0QkdhclVEa09vNXhzRHNTMFBlay00am5hMVd5WjNTYnk1RENtalN4Q0VWX21hMzQ5Z1JZLWo5X1BCSHpFelBnNEhxYkZfTVMxWVhUNXRNRG56Y1ozVnRCaTY5VC1ETHFEZ3NaSmVxRUtOUW9rRTVvanVIT2hsNFZSTThQcDRnRE9zeFN6VGdUY3FmbFEyTzczQWxEYVFzMzJLV202b0dVeUFV0gHWAUFVX3lxTFBBQ0lzN0d3bEpkSHNVT2dBWmZtWFd5QWl4UVBxb0ZxMVlfV19wRkF0MmVHa3k3VnctclFyTHdaUUtQRzRpcmFNdGhKNFE5Y05nZ0NFX0tpNGFCaWhvOWFaNnFrNFN5Y05Jb1VYd0lDT0QzZ0l3NUdud3U4THN6bEl6VlIzcGs4bkNtLUo2UFAyR01FcS1Ma2EzVVRudVNuWG9rbExUa0J1dUNUUHVxelRqRFZmZVh0TmhzLTY1MFpOTk50aWhHcXp1WWpwSklDX1pqMlJGUmc?oc=5",
-"fuente": "elDiario.es",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Tiempo en El Astillero, Cantabria por horas",
-"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MWTRJY2c3aEdUcVJFdzhjUVplZzNydEFNenFBb050UGl6Z3JreUI3QVJ5NzFDTTJIQkFZMlRkUjN0c3dXNFJnZ09fRWQ3ZjVkaTFGRTBpbDQ0SndyUlU5VE1BQWFLclk?oc=5",
-"fuente": "SpaceRef",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "La caja negra de Iryo descarta fallos previos en tren que sean «precursores del accidente» de Adamuz",
-"url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdllvZ3hmSktIWUNsME4wLWQ3Tmd5cHRFRHJBelN6dEJlZWpDTGh1S1NZU0g2dlBxWE5UUmp0RUhmUWJHN0UtQjVRS2k3RkwyYU1UMTRYQi1Zb21DRWR5UHllVmJBejgtUFphd1ZHU19qM1dkSk1VZmZsMV9DUWUwYkdka01QOF9OQ3l2TUVINElBSDE2aUdPcXRqSkZhU2xsdVZLVmdvallwRTJ6OEk3MWF4QXNVcWtsaWgxR3JRT19BTjExZXBxSllYNHFoTWZ6clZWQXlyWXVqNWRoTXFaYUhKdnY?oc=5",
-"fuente": "Cantabria Económica",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Ingenieros de Montes critican la falta de compromiso presupuestario de las medidas de protección civil para el 29N",
-"url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPamdTUnJEbmJNTlRFekppNjl6dUhuNFItN0JDc2x5ZHdESVNORE5fWExFTUwyM2xuNnpSbVZCQkpUc0hSWG90UUkzOXdUWUJEMDh1TW5YWVpvSjFZdEFxeE1PMDhlVDdUaXRKYkdxUXhjSUJVVkNfYkpxZXRRaEVjUi1ENWFvTzdwenV6WU5aWVRFZndnRmZEWU1hclB6SWJpRzFKaG8wNmoySU1uaXR2M0g0QmJuQi0xQTVGdWFTTVA0RUlkOTJLQ3g2Y1c2R05ycTNKOXZzT2twZjlzT0w5Z2ZIa1hrVUw1dTljQTNLQmVCbzVkM2tBZEhFV2E?oc=5",
-"fuente": "Cantabria Liberal",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Sanchez asegura que no hay contaminación en el traslado, lo dice él del Med Emre a Cartagena, que se realiza a baja velocidad",
-"url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNXzk0a2JOamtyMWtONG9TRnAwbllxWjIyVUJmbW5Mc0pMZEx4ME9NajYxeGtWNEVoY3BNM1RzdHBIQlVXVFNKaDV5cXpWbnVqbmFKV0pJYzhKTklneHZQdXNiemxORVJ6eWY1Zmw4eDJsb1VfOWhzZjFqUUJCdWhPVTMyMTFxRVViSTZYd3JLMWM1cWd5OUlrVFVMWjlnNjhfV1lqUnY2UXBZQlByb0tVOEdLUWN2bmNOODdEeGVwSFl2OWVGUkdiNnFkb2xtUXlpOU9VYkxGSG5SU21YVTdvUW1mZkxwRmdhdHg5aU9UcGFVM0VoamJaQ0MxYi1DVDhpVld1YVRvbFE?oc=5",
-"fuente": "Cantabria Liberal",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "La Audiencia Provincial de Cantabria condena a dos años por abuso sexual a menor tras la conformidad del acusado",
-"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZlFGSVUxa1JheW1kbGdUaWNNdThlSkZWa092azdnTDdlV3Z2NTRGYjRNUW5YSmk5R3RWUzVqN01sZG5CMllvY3ZLSkp4Y3NpaUJVeF9Lb2kxVXhPcXNaYjVpVW1XS2tTdEFwUlFxSktSZTVobUhKQzB6TlpuRXhVbkVwcTJuYkE4dUVOTW9wYVJVNzVBenp3aA?oc=5",
-"fuente": "MONCLOA.COM",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Seis narcos caen con medio millón en Bizkaia, Cantabria y Barcelona",
-"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXh2aVhhRXpJTHFnQS1WZFo2MUkwOTRUVklEM3A4VXZmdmx6TGlvajJEc0NRSFJrVHVPTXhCNWdmMkJHQ2o5MEhMRWxleUFQRkp6dElWVVZGa3B0bllEcExacFpzNE0tWjJ4cWFtV0FlT2RjRzA0aV80OVlUcnR6dGdSTlV5djA1MXhZOF9RT2RfTkxmbVVIZkVFS25nYXRV?oc=5",
-"fuente": "Narcodiario",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "El refugio secreto de Mario Casas en Cantabria: un paraíso de mar y montaña que solo pocos conocen en otoño",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR3dPazFrMFpyaEtITUdEaXE0b1NxSVlOWGNRY2VTc3pPd09YRG8wbjg5SWxsRU4wREZtekZCREM4d1lacWV1WnpGYVhJOVdua0F0ZlV5RHVWVjFMaGJ1VHBtLVh5d29iM3FtZjhHMU52WU5PS0ViQ1htOGhFYm9zbkEzNzNSSlQ2TkxkNTZkYXRyTUhiLVhEMWZhWVQyT0xGSFVQZTdzTGxnb2N2cWtYcVhqTHY0Z2tGdnN5NTdsanV2alFfbUNHN3JWZllPMVhDaHJiTklXOFg?oc=5",
-"fuente": "Noticias del Vino",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Taikai Santander: manga, anime, k-pop, gaming, cultura asiática",
-"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeTBOYjZnNWlsa2pXcDVULVduU3drYnVEczVpTk0wZVFhMW85Wmlrazktd2pCcXVPV25NTkhqclJTWWRxNllreEh6T1lFNUFrOEJSMF9DREppS2x6bkM0Ty1ETEo4TkJQc0JJUkt6eTkzQ01tQVNyclNXYlRaSk5UUXJpcGExcXJidXhRQXZLZGFlUHdHTWxpcy1XN0U2eml1THdYVnRGT0FjX3h4R0ZyYm9JZ0hTcG1YQVZIaTA3cGdzQUVsTUpTenE0SUEtSjQ4R3lj?oc=5",
-"fuente": "Fundación Santander Creativa",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Las prisas de López Estrada desatan críticas: denuncian obras preelectorales tras años de abandono",
-"url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNN0ExQlJfWklXbWowUFZ0ZmxNT2EyMUxsQ0VnczFYWnVMcXZzYndDYnRTRGZOUzR4eS1iOXQ4eXNVNk1BeGY5eFF2MnBMM1Fpc0ZpcEJUNVpjMG15Y3VpSDQ0aGNVdGJ4OXFwV2h4akdQNVhzQktqX3ZQdm53eVdOYmFmZTAwNWtDTzhVVEhOa3hJZS1DSFZHNE9vQ05sRHpFZ1NUc1l1NVFldFdTbUhyWGR1UEtiOTRvMkdDdjNFTDNoc0JkMzJxSlpKTl9paUFscGd3WlRKMjJsODlVN0hxc1lYSmpKVEV1RmJocmwxc2RrZ9IB9wFBVV95cUxNM3lteVdrX2tnNm04cjQ0cS16SG9FLXpvZUV6UHFVa0szWjN6VXUtNE45Z3VTYS1sOHN1a0lhS2hOYndMUlhiajg0cVRFY3hwTEx1R0FHbkhuSXdLX1F6M1Z5YnlfajZsSUFfc180MFFTaEN1c2VtUTZxSWFDNWNMLUduRTdkRXdKYzFNb09waHI3Q2Rsb3BCNk95S1htUXByLW94dFg4cVg2T1ZTSXN0ZXJvemFPSkVkZ01ZUXpORFptMF94VzcyWldNeEJIT05QU0xCWjd3TER1d0V3UGpqZGVaU0tua0VWLWtyOXJjd0syVWFDM2Vr?oc=5",
-"fuente": "ALERTA El Diario de Cantabria",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "En Santander, Sena ofrece 2.850 cupos gratuitos para educación superior: así puede inscribirse",
-"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTkxjU3JBeEJBOGxMUnRmbnE0M0RrMUVpYzRxWXg2TnBXd2h0Q0htQURHUWJIMURCWGN3QTg0VF9lUFJMTUlVb0tNejlWYmtIMGdqQ0J4LUNmX1R6TVBmb1hWYTJucDV3UmJxMEJFUW4tSEF3czV4Z09YMGYyUUUyMFFqRnBodGFVdzhpUkh5dVZ4eWJsemx4eno4U0VEbm0waEhETy1JV0NjekluU3dxS2ZZd29HUDI2UER2TTY2SDNmS3NHdWVvZ3g2N3BJQmZVVHNJRktIN1I4ZmdwWnhSd3l4bUhqZEdSTWlYXzZhWE04M0E?oc=5",
-"fuente": "Vanguardia",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Salomé Gutiérrez Cardona, de 18 años, murió este sábado como consecuencia de las lesiones que sufrió en un accidente en moto, el pasado 8 de noviembre, en la avenida Santander, de Manizales. 🔗 Encuentre el link de la noticia en el primer comentario 🗞",
-"url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNQ3p5VWNNXzA2al9sYTFLTXRFb1JfRy1yN1A3QVZUNzVlRUhiX1FNbG1Gb1h5ODY1LURmQ05pVEFwSnF1ZXBxbm5saXk1SlRkYlhmRXRuaUN4UTloY3NBOThNMThaMmJUSnprbnZGTzZYV2cyUTc5MmxxWjI1VTBjTUdua2JldTFRLWZjOEFoMlRfZERoNjlDRGJYTWpTaS0xLVZlTWItdmRmTmFOank5OG0xZUtodEZpZkVzTlFQWnFySnlHTF8yTm1OTG9oWmRIZ0NmTkQtbXdPVkdoWGtWaUpyVVc4cElxLW5MWF9IckhxM25teEFJNE1fVGgxQTJoQVk4?oc=5",
-"fuente": "Facebook",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Enjambre sísmico sacude a Santander, Boyacá, Huila y Chocó",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeERfUFZCY2FTNXU2eU5mRV9LbHJ0eHFET1g3UWdla2hOZ2lSOXlOaEY5bHJhQ3dEeHFGU00yZFVVZTVkeHJNdEQ4WkhzS3Y3d2NpVE5HVlJld2xHbXpFUGE5LU5uMTNwUzA5c3Q2ekFDcG5IYTV1Vk90RUtLbWEzYm54bTVhSWxaczFBTkFqejhVVld4Ti1J?oc=5",
-"fuente": "diariodelsur.com.co",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Feijóo busca conquistar Moncloa tras una campaña centrada en apelar al cambio y al voto \"prestado\" socialista",
-"url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPREpFbko5WFZ6bFBfQTJSTTExcEtldkV1aF9aSWlXa3Q5LVhwbDJTNnFvT3RCRXE4eVl1U3ZCUzlSaEpab0NFWk14eTFNNm9sRVdzRjhVV0ZzTFUzV2RBV21zdnkwb0dPYzRtUElqT0VjSGtvTzBqM25TVGdMY2RnVS1FS1VkMGczWFdTN0JoVC1SWFJCQWFGUFY0enlkaC03TzdTOEJSTVh5WmlSeHFzdXc1YnlNbGsxbUtPcVNQdkNuX1N5bW8xVWo4U1p0WHFhdUswdGp3cFhSTVoyRHF0OG5kT1VIck1xUTFzNHpsbXdCeVU?oc=5",
-"fuente": "Cantabria Liberal",
-"temas": [
-"otros"
-],
-"prioridad": "baja",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Bruselas cuestiona la gestión económica de Sánchez: exceso de gasto público y una política de vivienda que no consigue frenar los precios",
-"url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNT3ZUcFJrX0VMQkNPaG5lQzk4aHRlVDdsT082cGIyYk5LUm9FeXZHTUtmV2stTDFDSzV6UGt5MUx4eUtMYkliZGdOeEhZdEFDVlc1b0VidFpmMUJBZ2laa2JoVnRkU1R6QkY3cFV1VG5BcTlCOXRZUGtBQ2NNX2hycEV6dkJPZk5nLUE4MUhfOFR1cnYyQm5XU1BoR19MLXlMb0k1SjJZOHYtTENDU0luakY2QmpseFdYaHkweGhibTdib0VKYndVZXZHbDRSUjIyX3c5b3IxNnFWODVQdEx2TWpOMGxkZ0FLRVM2YS1fcmJmYTFYaWVGREtlOUpnU3FScVJNUnRRbFhyZkt1eVNpODN6Z3jSAZoCQVVfeXFMT0szVFdoVTVVVzVkMHNPeE51cUk2RHY3aHc0OUVVYTRGRU9PLTFaX3hSR003V0U2R1RUb3hGZE04RlZibWtBUXFWcGIyWUs2R0VhalhtZVl4dWlJVVMwbFBrOTJIb2VYaEN0OEUxUmQyYlM1MXc0bVpVYWZMZ293RE5NeHBwMkQtdjNKQUZTUzJBdkpqbTVpTzRVSk5weUY1WFNMZmhXNU5Wc2xxQ19vaFBQZDJtRWlIbG5DWVdZeVViWEJRekJpVlowajBYUjFkcEVKUzFhVnpLV01fMU1LYzZWMk82OXUyQ1BYRTNZazhUV0lXemtnQUFHM1V3Y0pROFNBbFJvMXdYR1NfWFdkNUtCaGNPb204Ymxn?oc=5",
-"fuente": "ALERTA El Diario de Cantabria",
-"temas": [
-"vivienda"
-],
-"prioridad": "media",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "En el marco de huelga laboral: Secretario general de Sintraferrominera accede a la empresa tras 6 años de impedimentos",
-"url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQYVNFZkhOYk1IN044bDhIWE5vNHQ1c2pBZElhSFE2SDFzY3ZUcHBOMEtGdmZFbWJFS1FnNFF4Y3R2VFBGWDdlSHRLaVpmX2NTcVpPQjJaU3FFOTRpekJ6bG9UWDRjOWFqRUxSMUNCVDYzSUdMOGozb2M3RWhwSFh3a0JJWEt6WlBnV1ZkMkNWQzVVa01HWklWWFRlQWZjUkx0YXFrNjk4TlZ1Zm5IamxHNjNsTTU1V1VjVkJNWExvNnIxdTVCdjZCcEZXeEdSVHctX0FtMk5pdXRiNmo0MmhfMTlhRVc3aXRUX2MtbE85Mi1ZeE1ZSGc?oc=5",
-"fuente": "Correo del Caroní",
-"temas": [
-"huelgas"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": true
-},
-{
-"titulo": "Manifestación en Barcelona para reclamar la libertad de 3 huelguistas presos por el 11N",
-"url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVEM2cmhnbVBZTjNvWUtzYVB2QVkzZVpPVThtZ3dEZ0NhX21TQmJUdFVlVkxPUnhEZElhejFSSHBnYkltNmlubTZmSkxSYXZWa25pVVhDX1FDSHFlTERRYkR2bDg0TldMQ1FuQ2xVRXRMLWpsSnJBeEhMMXV1VXQ4VXdWTjRmczZyVS1oM0xiSzBxb1FsOExsbEhZWVh2bmcwQ05INlp6TU41MURPT3l1dHF6a3dsM1JUOF9TS3EyeDNFRlZFaGkzcXJpMNIB0AFBVV95cUxNUlhETmhOUHdkeGtKMEIyX1hBbFFCVC1QMDBNLUlJLTY1YlIwdUtweUNYdElFNWZ1a0VxMFRGckVud0g0UVZuWkRUclNrbUhvX1JDQ3ZDYlN3Mldkdm9hZEFRM0VBVW9ZUXNTS05hVDE2MUdTRHZ5NVJKNmNPaEFpeHNNSkNGN3dRd1lqbWJyYU1yR1d5cE9Id3hXNC1BMEI3MlpaX3c3N2x0am0tb0l2aGY5U3k5ZU9KdS1yVWRJSkNCNTBqenRzNU4xRUFxOHc2?oc=5",
-"fuente": "Teleprensa",
-"temas": [
-"protestas"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Detenidos siete radicales tras una pelea entre grupos ultras en la previa del partido Alcorcón Zaragoza",
-"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93YUtMcTVoR3BPT2Z1Q0RlaUxTMWFjTzJpeTdtN3Z2RUVMRHd3eU5oeVNqRXpBNVVzV0JvUTl1QU1kbnNuOXBpNzd0NzRmMDhFUmFqbl9uaUxtLWdFWWxIeVk3UC1qaWgzUjEyc0lZbmpZTVdPVWFCNzZ30gF6QVVfeXFMT3dhS0xxNWhHcE9PZnVDRGVpTFMxYWNPMml5N203dnZFRUxEd3d5Tmh5U2pFekE1VXNXQm9ROXVBTWRuc245cGk3N3Q3NGYwOEVSYWpuX25pTG0tZ0VZbEh5WTdQLWppaDNSMTJzSVluallNV09VYUI3Nnc?oc=5",
-"fuente": "El Mundo",
-"temas": [
-"sucesos"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Dos personas resultan heridas tras la salida de vía de un vehículo en la autopista A-15 a su paso por Areso",
-"url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSnNpalo2R09kYUxjRmplX1JIaWFUT3ljSlotN2hHcXFoZXlvQnd6S2tsRHNoa1lNWlJxdDlrVVozd0Z1WC1ZOFI1UTdDVWZfZ2JYVmVZZ3lfeDdYY2Z2T1R4alFhSTkwZDVicWF2SGR3R09sXzJPQVVpZnVZVVgzTWF0U3U0UGJ4Mkk0ZjNiblQ5b1ZQZ19pb0NzaHM1X2xEYW5id2VoU2pCT0lJODRhMkZDMko3dWVpVnplM3hkMDdaYmI3bkdndUlfdUJTbXNRN2F1YjNNSTF0U0ZvTDRaZm1uN1ZKZEt3TUZyNldCZzdfTHdBcWxaVFNhT3FVRjRvNXBUOS02RzVrQQ?oc=5",
-"fuente": "Pamplona Actual",
-"temas": [
-"movilidad"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": true
-},
-{
-"titulo": "La batalla por los escaños decisivos, un Congreso fragmentado y la movilización del electorado: las claves del 29N",
-"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbnk2ZlNqRVJwSHhNYlRxRHVLamNYbnBmbXpHUmE5Z3RpcThfLWVBOWNSQVpjZ0Fob0JmUy0zNXdBeXFHczNaOG1hQzFjU0ZoSkJCVUhYNU91Wl9GaWljYlM2cmoyNllONTZKVXJnS2ZZbkEwRDFVSEg5UmRDdGVwTGpYcXdZcHI0VWJfQTctdVFBT00?oc=5",
-"fuente": "RTVE.es",
-"temas": [
-"protestas"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Requisitos, horarios y todo lo que debes saber para ir a votar en las elecciones generales 2026",
-"url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR01WLVZfeVJWOHN5QzNLMVdLTVZPZWFJNk9sZ2RQbVVvM1Z6cFBMUGhHZ1A2RDRzMERoMVR1c1U4WmUweW9PNDJaaGhMQzg2ZlBUUlZlT2FxazhXZ0dkbTd5b0tidUFWNF80SVhEYTFrS1NlbUhFcXdvemtiaGNNdnM2b1laRzA3d0M4d1B6OEZ2cWRrSjZKMDlNR2M3dUxBam9leGFTbWJYN3R4eXJsa0tLaw?oc=5",
-"fuente": "RTVE.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "¿Cuándo el voto es en blanco o nulo? ¿Cuántos sobres hay? La guía práctica para evitar despistes en las elecciones del 29N",
-"url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOMkpzUi1ibnNIcVloUkJibHgteUhXdC10VE1wNS1ydnFIdnlGaHVpalpHcER4cm5iRkt5dWJ4dm9fMGl4WnZ5V19pQTBoRDlWcG5Mdk5mYUFnZ2YxNHc1dlAzUW15WFpKRGZGVTdDTFcxZUF6NDduSzJrazIxSWxtX1V3UENIUGdzNkdPUzRRYmFDWDBFcGxMRVNLT3lTaXdacWJkbnFUOVEzMDd2NDlxbE9EWEVpN1ljOHRkeTUtbm0yNV9EdEFKZEw1a0d2NFRnSFljNGFQV0tuVWxxOU5KUXA3QUtNQ0hJSVJzRmZ4aWk3QTZlc0MzdVJEUGMzdVc0cWZN0gGDAkFVX3lxTE15azV3U0hUazhGNjBETGg4T2NlU1pPWU5HcTNQRC1EOUYzS2k5aGx2THhob0RNeEF4WG5sTFl0Qk9KUWNEcWpWazNPck4yU1hQUFVIaXBqY21Wb01XTWw3MXZIbk84Q042T09ienBwaVpYVW11TS1Eb3ZFU1lZZ0FjRXdNbzZBNFlfQ1JVN2NGbXhOMi1lQno0OF84NGJzWVliZV9sZEVGSXh6dmhvLWVaVDhjZHpJdVl6NHhKalB2d1NMZ3NjRkltcTVtZjdZcS1rQUZqWUdmUjVCM2ZYWXFuV01fYVRid0ZybndWLUxoVlFDMzRaRjdnOFB4SjlLSlprSTg?oc=5",
-"fuente": "LaSexta",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Guía de las elecciones del 29N: horarios, momentos clave y posibles pactos",
-"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEtxMk1wODYyTFJNRVY1cHE0bzJqQjVoZFdTTmlBNnRfRGQ5bVRSMGo5QzJrUUIwY3B5bDhoRTdaWGU5dVZzVFJRQjl3Z1plYk5VUWEwWnc5eHRTaVd4dWxsdjhqWUlVYVVNbmtTTWFWZDdVQVZvT21GMVphdm9TWTVodE1iXzFzSU9ieElQdmluV1pWeVdTNDZtaEtaYzFvRDc5VVJqU0pSLVRy0gGyAUFVX3lxTE9NVVp5b3I3bTVxSkFrazVuZ3EyeDBRNTdMSkh4ZVc2MkFxRkhZTFlqTDUzbi05aGlYMFFqd0RDVGlWMHQtSWFkQW02ek14WlVkcEQtaWd1Q2YzeWRNOWlJQ0dpTEhUU2t3aHZ5SmFxb3RlcVVoVnluQVZEdnVDZllHTjJqcldLUk9HcUZCWlV2MUlsX2MxNlowRVdJMndfcVVQUDZmSFUzNVpMUHFDUG95ZVE?oc=5",
-"fuente": "elDiario.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "'Le Monde' no ha publicado estas encuestas que dan la victoria al PSOE, es falso",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdExaMkFPWU5fXzN1SGNtOGJxX2RrVU5rTWo4d1VTeXFrSkdxWUx5VExrSmZWU1NTWmVBUVUyTUtRcTRKSEg1T2pjUDdQV0prUzRxaXFVRlRGb00tbFJtTlVFSkpkT21NdUx5MEZ2OTRLSk9hT25zRFdiTTF6T1VZWFNMLTlkcG5XYzctNERydUJkZXVhUHFJUXgxWDVYZ3RzUG1jaFRQMGc?oc=5",
-"fuente": "RTVE.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Resultados Elecciones Generales 2026 en San Bartolomé de las Abiertas | 29N",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeG44NUtxYnp5TjBYT3lRUTRCZUg0SExRMndfa2xkaFhKdzFPVW1JbnJvZ1JUci1aT2UtYnh2WmlMYUFnb3RLUWpvTW92SXBIMS14R2lYaEpLZEt6SERWWFVaQXVMTlhNNTBkZ1VkYnAyTEQ4eGo1SWoxNzZxTm1CWEJReXp1bm10WDFTTVJKLVZrY21ydTVaTFF2MTUxbEY4MC14MXg2dER3bEVtc3QwTEZCMTdwSDdD?oc=5",
-"fuente": "El Correo",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Última hora de las elecciones generales 29N en directo",
-"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lN05OY3lXU0dkTThLNWE4ZzZ1Rkt1TjF1WTBYNlppaHM1QlMzeHlLT0lPVENITXpkeUhscFhFRkU1TkZuYml5Rm4zQm9KVndvSHFVSFJTakFscktNaWZJOWsySEVobk94VENSSlJ1OGZ4dw?oc=5",
-"fuente": "GranadaDigital",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Lluís Orriols ve \"posible\" una participación de más del 75% en las elecciones del 29N",
-"url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNlBwUjMtcmdxeG9VYk1DMnRLTXFzOFQyTDRLa1RMd2tZU2lQQzRfN250bHQ3S01heHhvT0ZyQlJzMGZBeGtOYWtOM095NEVaTHRFNDlhblg1Qmd2MWgtWWpXTzV4NHNzVFh5N0N5UlpqNzJzcjBXQVpScWo4Zl9GVTdPRWVZS1YyNm5zRjV2VWdlU2RyTjdlVlV0clg3dFhPWk9oSHdRaDM3TVFGUHhHNU5ZOVRYbW9Pellqc1NSWHotMGRDOEVINHlSRnZaR1VMZGxRdXJVOWbSAdgBQVVfeXFMTzZQcFIzLXJncXhvVWJNQzJ0S01xczhUMkw0S2tUTHdrWVNpUEM0XzdudGx0N0tNYXh4b09GckJSczBmQXhrTmFrTjNPeTRFWkx0RTQ5YW5YNUJndjFoLVlqV081eDRzc1RYeTdDeVJaajcyc3IwV0FaUnFqOGZfRlU3T0VlWUtWMjZuc0Y1dlVnZVNkck43ZVZVdHJYN3RYT1pPaEh3UWgzN01RRlB4RzVOWTlUWG1vT3pZanNTUlh6LTBkQzhFSDR5UkZ2WkdVTGRsUXVyVTlm?oc=5",
-"fuente": "LaSexta",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Soria moviliza a 691 efectivos para las elecciones generales",
-"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdDdZTHlPMnJLUVAtYWRZQ0QybFBqOFd0VW5OWGtCY3lRaXBVelVyT2dMUWg0MHB4WFdDYW9WVDVVU2ctWmpHTnI5RUNVUTlaTHRFc3NVZlB4cmxmZXNKU2dxMGttX1N6QW50ZkQ1R3NOQUdVM3BwSWdWelJ5LUpFOEdzYmVRN000MUttOTV4Rm00Z0RjRkpQYkxvMG5RY2ZPOHVwNk80V2c?oc=5",
-"fuente": "Tribuna de Soria.",
-"temas": [
-"protestas",
-"politica"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Elecciones generales: los candidatos reflexionan entre cine, familia, amigos y deporte",
-"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObWp4a1ZkTWdxenhmZ0dJTDF0RVpkTGlTeWdYVldsRC05V0ZPVFFycEtHdmUtTGJqcmQ0TkdiVWtyUHFtenF1cEpBV3dNWTNvMUdyQ3JHZGg0UUltVmJaOU5zZjNzMjlWbkdyQjBYODVrbWdWNGkyQVk1TVdTeTdjSktlZ2JJOXVyNHFESXhmU3dwOVZxVnRjUWZEajAtYlItVjFVRUU1dU9OZDlWSzVHQTdhNnhpRS0xOE1ub1M1TWNrNUtWNldyckRsM2Z5RW1FY1hpMA?oc=5",
-"fuente": "castellonaldia.elmundo.es",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Jaca tiene un nuevo colegio electoral para estas Elecciones generales",
-"url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeTJtX3FhU1lERUI1UVZaWnVkd2ZoVnFCamFHUUEzcGxkQUl6Q2RPWGR5WFdDajNSZzJaVEhHcGxzdnpHSmhYNnQzLXV4UElDZU5iXzl4a3ZpcU00YzYzZ3B2VHJtWXVWQlFlSlpQb3RYeWgtY3FFRTItRnpUMm9VUkJ1U0doN1hWZHdSQnZQUGpMejBlcGF1MDVXR0VXejctWkRlQ1I1RVBBb2lBV3VsLUpoN1VGMjJMVlpySG44UTFDb0MwWlNZNEkxbW5KcVBjWndmMl80OVBEbzZuNTRWaFhiTdIB4wFBVV95cUxQeTJtX3FhU1lERUI1UVZaWnVkd2ZoVnFCamFHUUEzcGxkQUl6Q2RPWGR5WFdDajNSZzJaVEhHcGxzdnpHSmhYNnQzLXV4UElDZU5iXzl4a3ZpcU00YzYzZ3B2VHJtWXVWQlFlSlpQb3RYeWgtY3FFRTItRnpUMm9VUkJ1U0doN1hWZHdSQnZQUGpMejBlcGF1MDVXR0VXejctWkRlQ1I1RVBBb2lBV3VsLUpoN1VGMjJMVlpySG44UTFDb0MwWlNZNEkxbW5KcVBjWndmMl80OVBEbzZuNTRWaFhiTQ?oc=5",
-"fuente": "Cadena SER",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Elecciones generales del 29N: horarios, presentadores y especiales electorales de cada cadena",
-"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDJLYnhSazlrRW9EbFhZQkFQWWJlRXRLbHBYb2p3cWpEdlJlZE1ua0w5TlM0TzRDVmdPam9LZzlGNVBnSDBONndWR29KaGhmb2tvUlc0YlhfWHNZOU0yYXNQaFQ5WVVwMXppSVJfTTRoeUhUdXVXTGF6OWdFcFUzREFrMUVTRnFxZWc4bl91NHlUWHBs?oc=5",
-"fuente": "FormulaTV",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Esther Redondo, sobre el futuro de Sánchez tras el 29N: \"Si el PSOE se despeña por debajo de los 100 diputados, debería irse esa noche\"",
-"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQTFhRcnF3TGdYRnJTRFZLX2laS2pGeURwVDdUd0x4U1BtSEpXZ0hjU3BVeXJEOXp0dWVvVkN1MzdfVmlIczNPM0NYUkFEQU1ybGdPU1oxSG8xd1o0X3EzRUxzdUhuRElHNDUxY1JSM1VSZk5iUlJ4b0xxbWdXZXduQmtiSEo2ZWRSMnhWUXJmR196bWh3V2IxYTE2SFhlOW5oRkNJX2JnT2R3d1BZYm9ucHNiUUt4MnBsVEJ2NlptMlNTNHpycWYzdHhPZUkzUlFZRkpYaXZCZnJ6LVh3MXNSNHFZLWJadlFHOGdISndWWDBnLWdHakVTaHIyMDFHSVE1SUpFNNIBhAJBVV95cUxNNWJCTThZNmg3dlE4SGpwWTNDcVE2X3FBT2RkdUZoU2l6alZpU2VOMW93UlpQQVdudU1vazNub1hpbGtIRDZFejUwMkVvWEZ4UEZ2aUFOVTlmN2t3OWp5bE1Db3NBVXg4dGdLaUVETk9wS1dlVElqTDVBa0hKMUw5dmdBNUVRMGlqbll1cDU2Z0ZmbGw2cU5zNjEyYVJsTF9yVDU1ajBnSGhsbi1LQ2t5cHN4Z0lrU2c4RFJkLW1EaHpWLTZLSFVYcUNPQnBuX25fRjNFSTg4VDJrbTAtS1Nxcnp5LWFZZWNfRW9xYUhZbUlfVnV0TjFKUHJheWVVV094by13VA?oc=5",
-"fuente": "LaSexta",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "'Le Monde' denuncia la usurpación de su marca para difundir una encuesta falsa que da la victoria a Sánchez",
-"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZDJWRG1kbTk0U2I4WkN6T3cwbXZkNmFhQU9YNnJzNnNLczB6aGNUQ203N1Jqb0JHVW01UlctanZkZnVlWDlxeW5WcmJEQ3VhRGFpTk1oclBhcS00bW4ydm54akQyanJKRnRjVUR4aF9oRnh2dHc4NnZDUkJQRnp4X3BLeExJM0U1blI3RE9nUVMtVi1LWkxvU0dyRXV2THFZV0ZXZVV3UnBSNElrYnZmZVBUYkRidVhVSmc?oc=5",
-"fuente": "El Confidencial",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "España celebra elecciones generales el 29 de noviembre por crisis de vivienda",
-"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSXNHUXYxNzY5b3V6ZzFoTVJpMXgtem1Ba2cxWWVIQjdwamVjN2h3aFRLcWhYN2g4TllKb0x1aWJGeVJTRWYyaGVEMEp0Qnh1N29WNVZjUnBsdC1KTWl5Wmg4Um9ZQjRFZk9RZDVaLXBfbG5GNEN1UWtqYnhNY0xTLVUyTUs0d2hGb2NFdHNKUnhycERNYXlzSFYtSUV1WHl6V2k1SllOdw?oc=5",
-"fuente": "Espacio Diario",
-"temas": [
-"politica",
-"vivienda"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Todos los horarios de las elecciones del 29-N en España: a qué hora abren los colegios electorales y cuándo se sabrán los resultados",
-"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQSjlrek9SLXYxWnY5emZtTVN2M01sa0N5X1BOUk9jU3d4MUN2TURUNUNZWGpTdGRtRDFCczRFNk0zYVBaMlhOUTBiYnp2SmktZFBIS0Q3RTVLaFRSejVBYXBxeTVfZlMxMmRxTFpFdWFwMVZiZ1VFVkQ2SVpjYWFWUzRXTFlhUGNEd2pqVXJSZjhWcURhX3AxM3BxYVVWam9jQUtPMlAyV1d6eWFqZHNSWTdheGp5QjhDOE1Fa0Q2X1ZLSjdMdGVjUzRjbWtFUDFITGtCQjhhNGxINEY1ZUhvSDRQem81TFVPU1ktbzFVcll1d1lfZHFHWklxMFBQbTJCMlBBNNIBnwJBVV95cUxQWkJHY19yTUxqQkZ6RzVTM0phM2VXMk0tYXRFRFNkdVI4aE9ETjMyejlmWEE0WXdZVjFPektRdFhBNEpGQmdvSVdBdDBWTEx2NmtiallpeVZWR3J4ODd3bldqamp4NUlZZF9BczV5MTRoMjNUMmtrb3NmcXpqNU5Nb1lrSkczbDBhSl9TQUNWTHk5Qm9NX2tiVGRCU1JZNkowUm9RQVlwOFBDdkxNaHVDWFRUNDlhOUc0cmdIWHpuaU82cEt2ZWRzbU1QOUJJQ2xreVdvb2w5UXpJcjZ4RHN1Z201WHRVXzhVNEpyNTRmc1NNelFYbDM2WEl2Rk1lZl9nNklBTElwYkJzOHlLUEVuOXg3NXZjc0F4MXpzd0pkUQ?oc=5",
-"fuente": "Infobae",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Resultados Elecciones Generales 2026 en Casas de Ves | 29N",
-"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3NMa0xya2toaVBTaVpBNmJvdzZCSENXUG15SXNnZ2FvTklzSTZBS3NMUEdKT0JhQjJFS3cyRTJPSDZoN0Y4MVRjeVpSeTlWN1FkeDJJSkpzVHpFbmIwcEMxcldtTUZzajZsS1RvRlE1SXJqel8zcXpfRHNuVzJPMzFKUi1RRHltMV9LaGp4QzE3U2k0bk1mYnp3QjY?oc=5",
-"fuente": "Hoy",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Resultados Elecciones Generales 2026 en Vilar de Barrio | 29N",
-"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUm9fcmhnN093SGJ4TmI0R21WcXlPUXdvemVvMGJ4bExjekYxa0xPcF9yVHBNRDZaLTVNOVk1OFR3RDVkN0tKVl9mcF9MY2M3QnJwTkpsVmhsRGtVa3g3MGFPMXFfcWp1Q3hsamRpTDZKb3JsZE0wZlJvVUxRdDV2alZ3aXRPZjI1T3RPaEZYcldZUERHVm41dXJLeGJoV0VUVnlZ?oc=5",
-"fuente": "El Norte de Castilla",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Elecciones en España: el pueblo vasco de Arrigorriaga va a las urnas bajo la sombra del terror de ETA",
-"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTHhpb1g3al9pUk5PcjluQkZycGRMaGh1RmRWazRjR1YydkZOQU10d2Njb1JPRWI3RWozWXhfMmc5ZHZTMjJpRWdnODBqaHgxREZoelA5ZlpUYTBfU2FVU0xkaU1zM2tSX016R2ROLXFzUy14eVc2Ti05MUpvMXNWOXlGZmU1RmI5YWttUFBtZlJ0Nmh1MExaWjRkZ0hZR05ZSnY0aUJ5ampQRlZCT1JYYkI0VjVSelhT?oc=5",
-"fuente": "Clarin.com",
-"temas": [
-"eta_borroka",
-"politica"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": true
-},
-{
-"titulo": "Santiago Abascal (50) habla de su peculiar afición y gustos, sus miedos, de su infancia marcada porque ETA quería matar a su padre, qué le habría gustado ser y sus cantantes preferidos",
-"url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxObHpxbm1FaXBwdGFHWEtoRllncThxVTFzWFZRWlZhR2c3MC1ydThzcXBXU0JsQzZSSXB0WU10UzhWR1hOajE5QzBFX19RamhZQzFfeVJXTFJJT1ZLM19FUnh0WmlpNEpSUDN3d19sMW1oQ3NpSm11QS1pcmFtWU8tQmdmdXhhMXFtNkYySExWeXdyeVhNTWpIaWFWeWRDYlBRVkdFVFVIOFdjcHJralUxYzNNdDZ2YW9HNjUtNEpBQUR6MDJYUzRHUXRmQV9IUjc3eThRZEtrQ1RqZ2VjWUpwMXhJQmNtcDBUR3JYc1pUSXFsWlRXS1R1WVFyS21nRlhYLS1jRWRIZTRic0tVeGhoTlV4S3prckpkRnlBYjV6RUc3VHJ5eDRPckFIU0xFY2ZTazZ5UU15cXBtY3FtNTFRMERDMHBYSjjSAccCQVVfeXFMTmx6cW5tRWlwcHRhR1hLaEZZZ3E4cVUxc1hWUVpWYUdnNzAtcnU4c3FwV1NCbEM2UklwdFlNdFM4VkdYTmoxOUMwRV9fUWpoWUMxX3lSV0xSSU9WSzNfRVJ4dFppaTRKUlAzd3dfbDFtaENzaUptdUEtaXJhbVlPLUJnZnV4YTFxbTZGMkhMVnl3cnlYTU1qSGlhVnlkQ2JQUVZHRVRVSDhXY3Bya2pVMWMzTXQ2dmFvRzY1LTRKQUFEejAyWFM0R1F0ZkFfSFI3N3k4UWRLa0NUamdlY1lKcDF4SUJjbXAwVEdyWHNaVElxbFpUV0tUdVlRckttZ0ZYWC0tY0VkSGU0YnNLVXhoaE5VeEt6a3JKZEZ5QWI1ekVHN1RyeXg0T3JBSFNMRWNmU2s2eVFNeXFwbWNxbTUxUTBEQzBwWEo4?oc=5",
-"fuente": "Vozpopuli",
-"temas": [
-"eta_borroka"
-],
-"prioridad": "alta",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": true
-},
-{
-"titulo": "El voto obrero enfrenta al PSOE con Bildu, su socio más fiel, por el último escaño de Vizcaya",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUENxbkZzYkM4UVY0Vnl4Y2hiaVB4ZkdiS002U3VfdW1fVi1lZm5iendmZnpXODRmdWNRWVA4cU1JRjJScGREaF9TVWlpZzlnZm45TUZIaVhXVkQwZW9fZ3RzeUwzYm1SMC1MYS0xTy1rRkoxUm5NYWRWRUw5S0trNnBMVUtDRTQ3d3Bia3d5OGR6dXdrY29OVVZ6d9IBmwFBVV95cUxQUENxbkZzYkM4UVY0Vnl4Y2hiaVB4ZkdiS002U3VfdW1fVi1lZm5iendmZnpXODRmdWNRWVA4cU1JRjJScGREaF9TVWlpZzlnZm45TUZIaVhXVkQwZW9fZ3RzeUwzYm1SMC1MYS0xTy1rRkoxUm5NYWRWRUw5S0trNnBMVUtDRTQ3d3Bia3d5OGR6dXdrY29OVVZ6dw?oc=5",
-"fuente": "El Mundo",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "nacional",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-},
-{
-"titulo": "Daniel Fernández interpone una denuncia por el cierre de los Jardines de Pereda: «No nos vamos a quedar calladitos»",
-"url": "https://www.elfaradio.com/2026/11/28/daniel-fernandez-interpone-una-denuncia-por-el-cierre-de-los-jardines-de-pereda-no-nos-vamos-a-quedar-calladitos/",
-"fuente": "El Faradio | Periodismo que cuenta",
-"temas": [
-"politica"
-],
-"prioridad": "media",
-"ambito": "local",
-"ts": "2026-11-29T01:38:10+00:00",
-"alertado": false
-}
-],
+"ultimo_item": "2026-11-29T09:26:22+00:00",
+"ultimo_resumen": "2026-11-29T09:26:22+00:00",
+"pendientes": [],
 "hist_temas": {
 "otros": [
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
@@ -25500,23 +24624,10 @@
 "2026-11-29T01:38:10+00:00",
 "2026-11-29T01:38:10+00:00",
 "2026-11-29T01:38:10+00:00",
-"2026-11-29T01:38:10+00:00"
+"2026-11-29T01:38:10+00:00",
+"2026-11-29T09:26:22+00:00"
 ],
 "eventos": [
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
@@ -25565,10 +24676,6 @@
 "2026-11-28T20:36:44+00:00"
 ],
 "politica": [
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
-"2026-11-28T03:52:02+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
 "2026-11-28T12:43:14+00:00",
@@ -25599,9 +24706,7 @@
 "2026-11-28T20:36:44+00:00",
 "2026-11-28T20:36:44+00:00"
 ],
-"sindicatos": [
-"2026-11-28T03:52:02+00:00"
-],
+"sindicatos": [],
 "protestas": [
 "2026-11-28T20:36:44+00:00",
 "2026-11-28T20:36:44+00:00"
@@ -25612,7 +24717,7 @@
 "movilidad": [],
 "servicios": []
 },
-"ultima_pasada": "29/11 02:38",
+"ultima_pasada": "29/11 10:29",
 "tg_offset": 959138647,
 "pico_avisado": {
 "politica": "2026-11-28T20:36:44+00:00",
