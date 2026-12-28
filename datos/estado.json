@@ -1,259 +1,5 @@
 {
 "vistos": {
-"fa2c873683e5a1d8": "2026-12-21T01:01:46+00:00",
-"60360bec66709458": "2026-12-21T01:01:46+00:00",
-"cdfbc577f6034095": "2026-12-21T01:01:46+00:00",
-"8119bf27def4dd4d": "2026-12-21T01:01:46+00:00",
-"0833db9a7c18209a": "2026-12-21T01:01:46+00:00",
-"be50a9d69f926463": "2026-12-21T01:01:46+00:00",
-"c089a1d5d89ad48b": "2026-12-21T01:01:46+00:00",
-"5718c3e7a8c5571d": "2026-12-21T01:01:46+00:00",
-"78a8e2ad9b391f33": "2026-12-21T01:01:46+00:00",
-"2cd6b7c00d2ecf13": "2026-12-21T01:01:46+00:00",
-"5a7006c7d6fe0c56": "2026-12-21T01:01:46+00:00",
-"ceb71bf7c5017e82": "2026-12-21T01:01:46+00:00",
-"3895df044caf1759": "2026-12-21T01:01:46+00:00",
-"0d60545b8f89510c": "2026-12-21T01:01:46+00:00",
-"ad20160460f358db": "2026-12-21T01:01:46+00:00",
-"6ac652be821ed9a4": "2026-12-21T01:01:46+00:00",
-"38d71b61a43c735e": "2026-12-21T01:01:46+00:00",
-"664ad70da99806ab": "2026-12-21T01:01:46+00:00",
-"98b0c7d7af84231a": "2026-12-21T01:01:46+00:00",
-"c7a1870148045543": "2026-12-21T01:01:46+00:00",
-"58326fd9f110a6c7": "2026-12-21T01:01:46+00:00",
-"a08893ea4daa5e71": "2026-12-21T01:01:46+00:00",
-"38e547457bc7b14d": "2026-12-21T01:01:46+00:00",
-"ba808d2cf8808888": "2026-12-21T01:01:46+00:00",
-"8d2e3edb908c154a": "2026-12-21T01:01:46+00:00",
-"c82f671b1710db1d": "2026-12-21T01:01:46+00:00",
-"e2d150c913677222": "2026-12-21T01:01:46+00:00",
-"af37c7b125fd8c8d": "2026-12-21T01:01:46+00:00",
-"de9572a43a825e36": "2026-12-21T01:01:46+00:00",
-"fadc3c6f51f537b6": "2026-12-21T01:01:46+00:00",
-"c710620589a4a74a": "2026-12-21T01:01:46+00:00",
-"be39f6819b43fba2": "2026-12-21T01:01:46+00:00",
-"cd912ce3399a1798": "2026-12-21T01:01:46+00:00",
-"8009be93890c9aa4": "2026-12-21T01:01:46+00:00",
-"095dd45e0a557380": "2026-12-21T01:01:46+00:00",
-"59713db0381ba233": "2026-12-21T01:01:46+00:00",
-"01c12d8e36d941c5": "2026-12-21T01:01:46+00:00",
-"cce8769c25a5110d": "2026-12-21T01:01:46+00:00",
-"e0d26a55c137360d": "2026-12-21T01:01:46+00:00",
-"a72c9c7baa545925": "2026-12-21T01:01:46+00:00",
-"c30e4ae1e7dfbb98": "2026-12-21T01:01:46+00:00",
-"f84fa98e05722a1a": "2026-12-21T01:01:46+00:00",
-"9b2d145e1c686049": "2026-12-21T01:01:46+00:00",
-"ca3f2929055b80ba": "2026-12-21T01:01:46+00:00",
-"69d237eda3bb7cfd": "2026-12-21T01:01:46+00:00",
-"9990307240908f13": "2026-12-21T01:01:46+00:00",
-"7ad5e5934d262a73": "2026-12-21T01:01:46+00:00",
-"7bb9dfc3c5170dd2": "2026-12-21T01:01:46+00:00",
-"3b00f0aae13afbb7": "2026-12-21T01:01:46+00:00",
-"653d3072fcfdc51b": "2026-12-21T01:01:46+00:00",
-"0d950114e6a31d87": "2026-12-21T01:01:46+00:00",
-"bca329fe60acc511": "2026-12-21T01:01:46+00:00",
-"63e6156686bb129b": "2026-12-21T01:01:46+00:00",
-"41d2d24e5bd940ce": "2026-12-21T01:01:46+00:00",
-"43680371a12e1226": "2026-12-21T01:01:46+00:00",
-"2f8c930841b41676": "2026-12-21T01:01:46+00:00",
-"91e4d11c1131f9a9": "2026-12-21T01:01:46+00:00",
-"df9c7abaf1c0779d": "2026-12-21T01:01:46+00:00",
-"1d0b06704ec86241": "2026-12-21T01:01:46+00:00",
-"21a85ca530c02415": "2026-12-21T01:01:46+00:00",
-"df1016ac2f875f46": "2026-12-21T01:01:46+00:00",
-"45984bae8458b147": "2026-12-21T01:01:46+00:00",
-"0a0bc6e6344316b5": "2026-12-21T01:01:46+00:00",
-"3988ade35c0ac337": "2026-12-21T01:01:46+00:00",
-"71e366d2e6d6e85a": "2026-12-21T01:01:46+00:00",
-"91e9c62e3b22d30b": "2026-12-21T01:01:46+00:00",
-"f9d4eeef20d18fc2": "2026-12-21T01:01:46+00:00",
-"f87729037c02ad78": "2026-12-21T01:01:46+00:00",
-"be4098f132077baa": "2026-12-21T01:01:46+00:00",
-"787bc606c780081d": "2026-12-21T01:01:46+00:00",
-"9536ab36f787c415": "2026-12-21T01:01:46+00:00",
-"6848af2b22218be8": "2026-12-21T01:01:46+00:00",
-"4f8209c9e858c9dd": "2026-12-21T01:01:46+00:00",
-"c1d14420731c600d": "2026-12-21T01:01:46+00:00",
-"7ead91c40dce0392": "2026-12-21T01:01:46+00:00",
-"03de7e648b189dfc": "2026-12-21T01:01:46+00:00",
-"a4360cefb4951381": "2026-12-21T01:01:46+00:00",
-"a1c2cde5df8428a9": "2026-12-21T01:01:46+00:00",
-"893f031f5690dc50": "2026-12-21T01:01:46+00:00",
-"9e440ed770feac96": "2026-12-21T01:01:46+00:00",
-"aa476b8936c6e0ca": "2026-12-21T01:01:46+00:00",
-"7d163e194d6c747e": "2026-12-21T01:01:46+00:00",
-"05c0a112ff3d50e8": "2026-12-21T01:01:46+00:00",
-"c36064a8aa903d6b": "2026-12-21T01:01:46+00:00",
-"af3d8b22fb9ee71b": "2026-12-21T01:01:46+00:00",
-"1bb67911bd4d89f1": "2026-12-21T01:01:46+00:00",
-"892c4468a3f8c37a": "2026-12-21T01:01:46+00:00",
-"0e0de03979e6cbaf": "2026-12-21T01:01:46+00:00",
-"6440624fd0ff8958": "2026-12-21T01:01:46+00:00",
-"292782f5f0e92d42": "2026-12-21T01:01:46+00:00",
-"dde677211abb67ca": "2026-12-21T01:01:46+00:00",
-"c6baa53f096db2de": "2026-12-21T01:01:46+00:00",
-"2d2b3b7471e2e091": "2026-12-21T01:01:46+00:00",
-"ec0cb8b702585063": "2026-12-21T01:01:46+00:00",
-"3d163bec75fafb58": "2026-12-21T01:01:46+00:00",
-"1d5633f37b80ff75": "2026-12-21T01:01:46+00:00",
-"7e6dc2e4a1c58987": "2026-12-21T01:01:46+00:00",
-"2c68432e99a936d6": "2026-12-21T01:01:46+00:00",
-"134599dea1279943": "2026-12-21T01:01:46+00:00",
-"f3bd8ef89021d877": "2026-12-21T01:01:46+00:00",
-"bb78d0c6c79f29ee": "2026-12-21T01:01:46+00:00",
-"b951644995a2605f": "2026-12-21T01:01:46+00:00",
-"14693d50b7a86f7d": "2026-12-21T01:01:46+00:00",
-"b7341f21ebf7c99c": "2026-12-21T01:01:46+00:00",
-"051c503adcdf111e": "2026-12-21T01:01:46+00:00",
-"9259e57f40eadcc9": "2026-12-21T01:01:46+00:00",
-"74bab3aa473519f1": "2026-12-21T01:01:46+00:00",
-"81d8506adbacb5ff": "2026-12-21T01:01:46+00:00",
-"212aaf8eda603c73": "2026-12-21T01:01:46+00:00",
-"1fac719d0c3eb4d0": "2026-12-21T01:01:46+00:00",
-"1e3a63a9ac982bc3": "2026-12-21T01:01:46+00:00",
-"76b89b667a69524f": "2026-12-21T01:01:46+00:00",
-"4cd5d858697aa763": "2026-12-21T01:01:46+00:00",
-"7709049eb676a31f": "2026-12-21T01:01:46+00:00",
-"2b2d15226c6f136e": "2026-12-21T01:01:46+00:00",
-"6cd19d0bf44fdb28": "2026-12-21T01:01:46+00:00",
-"feb2239f2a8b2dbf": "2026-12-21T01:01:46+00:00",
-"c587bb5d6d47b025": "2026-12-21T01:01:46+00:00",
-"9111e513339c627e": "2026-12-21T01:01:46+00:00",
-"13f66faf2d412b9c": "2026-12-21T01:01:46+00:00",
-"c0787293c088f15d": "2026-12-21T01:01:46+00:00",
-"2402a3751737aab2": "2026-12-21T01:01:46+00:00",
-"479ea4b75042baf2": "2026-12-21T01:01:46+00:00",
-"256b97a4accab6df": "2026-12-21T01:01:46+00:00",
-"c70a06348f5c8ee3": "2026-12-21T01:01:46+00:00",
-"72495c08ea4e55d9": "2026-12-21T01:01:46+00:00",
-"c12dec8b68fd66b7": "2026-12-21T01:01:46+00:00",
-"800cb8989014ca73": "2026-12-21T01:01:46+00:00",
-"06b63e9a60ff4ab1": "2026-12-21T01:01:46+00:00",
-"a82fba5eb46c7815": "2026-12-21T01:01:46+00:00",
-"9e500d33fcfe5552": "2026-12-21T01:01:46+00:00",
-"d4cf5f7ce557fcb0": "2026-12-21T01:01:46+00:00",
-"1ee09d4cffa7ad72": "2026-12-21T01:01:46+00:00",
-"e859fc2f595612fa": "2026-12-21T01:01:46+00:00",
-"a871bef5f782d4b1": "2026-12-21T01:01:46+00:00",
-"b2d54188965fd658": "2026-12-21T01:01:46+00:00",
-"f20334ee33a33167": "2026-12-21T01:01:46+00:00",
-"eec0ade86e9b3a04": "2026-12-21T01:01:46+00:00",
-"b37da15fa376b3e2": "2026-12-21T01:01:46+00:00",
-"629d742477c2e216": "2026-12-21T01:01:46+00:00",
-"0bd06a5df76af852": "2026-12-21T01:01:46+00:00",
-"97919d0dd7cd01a3": "2026-12-21T01:01:46+00:00",
-"6709d89011e70b71": "2026-12-21T01:01:46+00:00",
-"8243ab462ff88b18": "2026-12-21T01:01:46+00:00",
-"678b3629bf67dfd2": "2026-12-21T01:01:46+00:00",
-"698f1125c280e972": "2026-12-21T01:01:46+00:00",
-"8bff66a8e1974205": "2026-12-21T01:01:46+00:00",
-"f4f4522a68650eee": "2026-12-21T01:01:46+00:00",
-"359d0e8c170ee02e": "2026-12-21T01:01:46+00:00",
-"901359e2e98b2120": "2026-12-21T01:01:46+00:00",
-"6bbbe641bc5e4791": "2026-12-21T01:01:46+00:00",
-"e5f2ebd7bf0f13ad": "2026-12-21T01:01:46+00:00",
-"9b795715de2bb5a2": "2026-12-21T01:01:46+00:00",
-"21c2a20d338d2d6c": "2026-12-21T01:01:46+00:00",
-"f8e5929ed130460e": "2026-12-21T01:01:46+00:00",
-"1665e81ccf661c06": "2026-12-21T01:01:46+00:00",
-"66869d6eaf4a066f": "2026-12-21T01:01:46+00:00",
-"d7e2b531a0a91b8e": "2026-12-21T01:01:46+00:00",
-"9602bd816516f2b1": "2026-12-21T01:01:46+00:00",
-"045cb8692c9ba6fa": "2026-12-21T01:01:46+00:00",
-"dd058e6531f04f6b": "2026-12-21T01:01:46+00:00",
-"2210cc5c310fdd6c": "2026-12-21T01:01:46+00:00",
-"c69acdeab0fb7e56": "2026-12-21T01:01:46+00:00",
-"b32eb6a83ea46c38": "2026-12-21T01:01:46+00:00",
-"c95ed1766e22abc5": "2026-12-21T01:01:46+00:00",
-"0cef98ebb42e179e": "2026-12-21T01:01:46+00:00",
-"7fa647e975777a5c": "2026-12-21T01:01:46+00:00",
-"634ebf77c1866547": "2026-12-21T01:01:46+00:00",
-"d0264ec9b3ca3d14": "2026-12-21T01:01:46+00:00",
-"4f7e276619883dbf": "2026-12-21T01:01:46+00:00",
-"457dca0d79552d05": "2026-12-21T01:01:46+00:00",
-"dd418201b95f4217": "2026-12-21T01:01:46+00:00",
-"b81b4c7fe41c9d7c": "2026-12-21T01:01:46+00:00",
-"ba409596c9478130": "2026-12-21T01:01:46+00:00",
-"c802d644d0910a9a": "2026-12-21T01:01:46+00:00",
-"95e4b6ccc69b0499": "2026-12-21T01:01:46+00:00",
-"793785aebeab4b75": "2026-12-21T01:01:46+00:00",
-"1ef48b367dd67ea4": "2026-12-21T01:01:46+00:00",
-"1305f0cb7e972fde": "2026-12-21T01:01:46+00:00",
-"31fc3cf122454642": "2026-12-21T01:01:46+00:00",
-"303cbcdb496425ff": "2026-12-21T01:01:46+00:00",
-"cbb0a291c6be52cb": "2026-12-21T01:01:46+00:00",
-"d13da976504b7304": "2026-12-21T01:01:46+00:00",
-"57bc2264ab6d5b50": "2026-12-21T01:01:46+00:00",
-"a7a2a5c65a1ddb47": "2026-12-21T01:01:46+00:00",
-"6fd8ccd3b8d7c3d4": "2026-12-21T01:01:46+00:00",
-"6050f68ad5d2b897": "2026-12-21T01:01:46+00:00",
-"a753bcb3753a8afe": "2026-12-21T01:01:46+00:00",
-"a14164522665a10b": "2026-12-21T01:01:46+00:00",
-"ad20f84fea3c1e84": "2026-12-21T01:01:46+00:00",
-"134d2d6a05ca5d45": "2026-12-21T01:01:46+00:00",
-"ea0d87760d38513e": "2026-12-21T01:01:46+00:00",
-"d68f1a89aed7140d": "2026-12-21T01:01:46+00:00",
-"1a0ca990a7d345f9": "2026-12-21T01:01:46+00:00",
-"2a403867d6ec631a": "2026-12-21T01:01:46+00:00",
-"d82b517d41bef43a": "2026-12-21T01:01:46+00:00",
-"de66f79a4b7f901f": "2026-12-21T01:01:46+00:00",
-"bbdba7b72c166b1e": "2026-12-21T01:01:46+00:00",
-"ba453ae343af58e4": "2026-12-21T01:01:46+00:00",
-"a70b267ae7b01180": "2026-12-21T01:01:46+00:00",
-"9bf0cca567d1a519": "2026-12-21T01:01:46+00:00",
-"db7e1fa9c23b9743": "2026-12-21T01:01:46+00:00",
-"caf85d805cf1ca88": "2026-12-21T01:01:46+00:00",
-"ef4f705ee06b45b0": "2026-12-21T01:01:46+00:00",
-"e1984343a4eb6090": "2026-12-21T01:01:46+00:00",
-"779c3d0fdc6e3ab0": "2026-12-21T01:01:46+00:00",
-"cff4b4195f974c72": "2026-12-21T01:01:46+00:00",
-"8fe13254c1b0c3aa": "2026-12-21T01:01:46+00:00",
-"b8d7809af3b2bbdf": "2026-12-21T01:01:46+00:00",
-"bc84ff1a1811a01f": "2026-12-21T01:01:46+00:00",
-"2801d9de0b072fe9": "2026-12-21T01:01:46+00:00",
-"4a344105e7e3dbdd": "2026-12-21T01:01:46+00:00",
-"433470f6f2beb1e5": "2026-12-21T01:01:46+00:00",
-"b1c1f88f96f632f5": "2026-12-21T01:01:46+00:00",
-"210bf59cf21a2c40": "2026-12-21T01:01:46+00:00",
-"bee87bb005fdcc15": "2026-12-21T01:01:46+00:00",
-"c164b704bc116197": "2026-12-21T01:01:46+00:00",
-"99c80c73916fb3fb": "2026-12-21T01:01:46+00:00",
-"6e6bf14779e11de3": "2026-12-21T01:01:46+00:00",
-"b317911b35daccd2": "2026-12-21T01:01:46+00:00",
-"6fe9c1e5b90f5312": "2026-12-21T01:01:46+00:00",
-"c69fd3d9be71acaa": "2026-12-21T01:01:46+00:00",
-"47a323a099c93a95": "2026-12-21T01:01:46+00:00",
-"530e556e90f34b0d": "2026-12-21T01:01:46+00:00",
-"e937da14804b3042": "2026-12-21T01:01:46+00:00",
-"57c10e21b36c4790": "2026-12-21T01:01:46+00:00",
-"17b8c722a06a84e5": "2026-12-21T01:01:46+00:00",
-"414789fe9806a6f4": "2026-12-21T01:01:46+00:00",
-"44d6652e1c5d4cdd": "2026-12-21T01:01:46+00:00",
-"44608e71c06b83ee": "2026-12-21T01:01:46+00:00",
-"40920d67ba1d171a": "2026-12-21T01:01:46+00:00",
-"75d2f81aa4977650": "2026-12-21T01:01:46+00:00",
-"8a695f1a2b5c26a6": "2026-12-21T01:01:46+00:00",
-"c1b27727883fbd25": "2026-12-21T01:01:46+00:00",
-"c76034f1a85b59bd": "2026-12-21T01:01:46+00:00",
-"ba23ed4774c246d2": "2026-12-21T01:01:46+00:00",
-"e0d53191ca3822c1": "2026-12-21T01:01:46+00:00",
-"20a3a9ee493cb9d3": "2026-12-21T01:01:46+00:00",
-"c1bf66fb3c53991e": "2026-12-21T01:01:46+00:00",
-"796018ca102a7794": "2026-12-21T01:01:46+00:00",
-"d479dc87bda48883": "2026-12-21T01:01:46+00:00",
-"926fc705b1d24228": "2026-12-21T01:01:46+00:00",
-"0da4aa53c9642096": "2026-12-21T01:01:46+00:00",
-"de3af197c08d8930": "2026-12-21T01:01:46+00:00",
-"4953f3d206dcb091": "2026-12-21T01:01:46+00:00",
-"4ab4f2957ec46a27": "2026-12-21T01:01:46+00:00",
-"0d0ca7e0744426ae": "2026-12-21T01:01:46+00:00",
-"fa187e55c3981030": "2026-12-21T01:01:46+00:00",
-"446196e9f0a6e92d": "2026-12-21T01:01:46+00:00",
-"6fe8a044f5e45938": "2026-12-21T01:01:46+00:00",
-"16d0aa740329cb48": "2026-12-21T01:01:46+00:00",
-"d77cf0294eb94e70": "2026-12-21T01:01:46+00:00",
-"b5a6be950d4b785a": "2026-12-21T01:01:46+00:00",
-"5b7e13025266716b": "2026-12-21T01:01:46+00:00",
 "3b68c7e756855608": "2026-12-21T07:11:33+00:00",
 "236fa81d5f5cddb5": "2026-12-21T07:11:33+00:00",
 "01673c1d3d9c97a7": "2026-12-21T07:11:33+00:00",
@@ -10442,199 +10188,193 @@
 "111348eff2b16f5d": "2026-12-27T23:33:52+00:00",
 "ef6d3a0fd05b38f7": "2026-12-27T23:33:52+00:00",
 "39651712a3012a8b": "2026-12-27T23:33:52+00:00",
-"f1280beb8bd0720d": "2026-12-27T23:33:52+00:00"
+"f1280beb8bd0720d": "2026-12-27T23:33:52+00:00",
+"4cdab277b42c2b24": "2026-12-28T03:16:07+00:00",
+"64ad59c8cc0e88df": "2026-12-28T03:16:07+00:00",
+"abcba85df130e97b": "2026-12-28T03:16:07+00:00",
+"6978b6935fdfed0f": "2026-12-28T03:16:07+00:00",
+"cad0571da013b393": "2026-12-28T03:16:07+00:00",
+"605bddeb2bba906a": "2026-12-28T03:16:07+00:00",
+"db878f5dbd0cc9aa": "2026-12-28T03:16:07+00:00",
+"8ae1b2f04aa3b8c0": "2026-12-28T03:16:07+00:00",
+"bb042e7c6bd4ed0c": "2026-12-28T03:16:07+00:00",
+"a9ba348f5781e729": "2026-12-28T03:16:07+00:00",
+"8c512f99b9c60cc5": "2026-12-28T03:16:07+00:00",
+"b6db865fe0a55431": "2026-12-28T03:16:07+00:00",
+"3847dee345fe57f1": "2026-12-28T03:16:07+00:00",
+"bd15ce7cff6724e6": "2026-12-28T03:16:07+00:00",
+"818e321255764bfd": "2026-12-28T03:16:07+00:00",
+"0596c6ae442bb0de": "2026-12-28T03:16:07+00:00",
+"7faa695dba422cf2": "2026-12-28T03:16:07+00:00",
+"fd0af4f6700679c0": "2026-12-28T03:16:07+00:00",
+"29fcbfa7067a3d8b": "2026-12-28T03:16:07+00:00",
+"7b7190dc22598a11": "2026-12-28T03:16:07+00:00",
+"b5a6b328d055453e": "2026-12-28T03:16:07+00:00",
+"3ec0ccaf5c92ec2f": "2026-12-28T03:16:07+00:00",
+"8119aa89da015788": "2026-12-28T03:16:07+00:00",
+"6731ee1fd49e3c52": "2026-12-28T03:16:07+00:00",
+"eb2d1295d7b76265": "2026-12-28T03:16:07+00:00",
+"2994eb4483b86866": "2026-12-28T03:16:07+00:00",
+"074d47db9f353a0f": "2026-12-28T03:16:07+00:00",
+"d0882830f310b8e8": "2026-12-28T03:16:07+00:00",
+"937a7eb9b32ed2d9": "2026-12-28T03:16:07+00:00",
+"1da9c7e9cb8b352c": "2026-12-28T03:16:07+00:00",
+"da0b713eb0ccb9ae": "2026-12-28T03:16:07+00:00",
+"3c8c4bb2222877fb": "2026-12-28T03:16:07+00:00",
+"1ef42f6ca1c4d676": "2026-12-28T03:16:07+00:00",
+"98a64e6c797d72f3": "2026-12-28T03:16:07+00:00",
+"02bfc05e5c1fb2d5": "2026-12-28T03:16:07+00:00",
+"4cdf21b53a3b774a": "2026-12-28T03:16:07+00:00",
+"518b7a10c16ffc89": "2026-12-28T03:16:07+00:00",
+"a9c7fbfd76fd51f2": "2026-12-28T03:16:07+00:00",
+"07e64cdf2887872d": "2026-12-28T03:16:07+00:00",
+"121c44821eb9055e": "2026-12-28T03:16:07+00:00",
+"e947ed07acf14357": "2026-12-28T03:16:07+00:00",
+"1318b35512a56916": "2026-12-28T03:16:07+00:00",
+"843b5cecea4c8535": "2026-12-28T03:16:07+00:00",
+"51c78d83fb6a1268": "2026-12-28T03:16:07+00:00",
+"ce14b2f663a4c667": "2026-12-28T03:16:07+00:00",
+"4bd086e59b57fcad": "2026-12-28T03:16:07+00:00",
+"c757267ffa8d8675": "2026-12-28T03:16:07+00:00",
+"ea44c42d364826d5": "2026-12-28T03:16:07+00:00",
+"09bba712ae757112": "2026-12-28T03:16:07+00:00",
+"862ada6b1248f167": "2026-12-28T03:16:07+00:00",
+"79ae00f3c4f1b1d9": "2026-12-28T03:16:07+00:00",
+"9cf0334ea24c8354": "2026-12-28T03:16:07+00:00",
+"f07dc3b1499e879f": "2026-12-28T03:16:07+00:00",
+"4bc2c7a368e87772": "2026-12-28T03:16:07+00:00",
+"0d1a4f2681b5e509": "2026-12-28T03:16:07+00:00",
+"d322852ece498148": "2026-12-28T03:16:07+00:00",
+"f7218c3932cb77ff": "2026-12-28T03:16:07+00:00",
+"13436f42f7955e8b": "2026-12-28T03:16:07+00:00",
+"965d6bdf6c11a9df": "2026-12-28T03:16:07+00:00",
+"f8c6b76d6a76a5ce": "2026-12-28T03:16:07+00:00",
+"5fb6cf58a9c959fc": "2026-12-28T03:16:07+00:00",
+"cb7ad2fbfc7c3b76": "2026-12-28T03:16:07+00:00",
+"5078c23ffcece0c2": "2026-12-28T03:16:07+00:00",
+"bf004f142a8640ed": "2026-12-28T03:16:07+00:00",
+"b5408df2e30ebc7b": "2026-12-28T03:16:07+00:00",
+"62a27c8bdd57101c": "2026-12-28T03:16:07+00:00",
+"39ba59734c18400d": "2026-12-28T03:16:07+00:00"
 },
 "salud": {
 "gnews:Santander -\"Banco Santander\" -Botín -Colombia -Bucaramanga": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:Cantabria": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(concentración OR manifestación OR protesta OR huelga OR convocatoria) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(incendio OR accidente OR corte OR cortada OR evacuación OR temporal) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(elecciones OR mitin OR candidato OR candidata OR encuesta) Cantabria": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:site:elfaradio.com": {
-"fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-12-27T23:33:52+00:00",
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aelfaradio.com%20when%3A1d&hl=es&gl=ES&ceid=ES:es"
 },
 "gnews:site:eldiariomontanes.es": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:site:ifomo.es": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:\"huelga general\"": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:\"elecciones generales\" (\"29 de noviembre\" OR 29N)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:huelga (Renfe OR Adif OR ALSA OR transportistas OR \"controladores aéreos\" OR Aena)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:(aviso OR alerta) AEMET (Cantábrico OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "rss:https://www.elfaradio.com/feed/": {
-"fallos": 1,
+"fallos": 2,
 "ultimo_ok": "2026-12-27T19:56:45+00:00",
 "error": "ReadTimeout: HTTPSConnectionPool(host='www.elfaradio.com', port=443): Read timed out. (read timeout=20)"
 },
 "gdelt:(Santander OR Cantabria) sourcelang:spanish": {
-"fallos": 6,
+"fallos": 7,
 "ultimo_ok": "2026-12-26T18:49:31+00:00",
 "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Santander+OR+Cantabria%29+sourcelang%3Aspanish&mode=artlist&format=json&maxrecords=75&times",
 "avisado": true
 },
 "reddit:cantabria": {
-"fallos": 122,
+"fallos": 123,
 "ultimo_ok": "2026-11-17T09:45:20+00:00",
 "error": "HTTPError: 404 Client Error: Not Found for url: https://www.reddit.com/r/cantabria/new/.rss",
 "avisado": true
 },
 "mastodon:mastodon.social/santander": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "mastodon:mastodon.social/cantabria": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(CCOO OR UGT OR \"Comisiones Obreras\" OR CGT OR CNT OR CSIF) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(\"extrema derecha\" OR ultraderecha OR neonazi OR falange OR \"extrema izquierda\" OR antifascista OR antifa) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(Vox OR PRC OR \"Partido Regionalista\" OR PSOE OR \"Partido Popular\" OR Podemos OR Sumar OR \"Izquierda Unida\") Cantabria (mitin OR acto OR campaña OR concentración)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(disturbios OR altercados OR \"cargas policiales\" OR enfrentamientos) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:(CCOO OR UGT) (huelga OR movilización OR manifestación OR \"huelga general\")": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(ETA OR \"kale borroka\" OR borroka OR abertzale OR \"ongi etorri\" OR \"enaltecimiento del terrorismo\") (Santander OR Cantabria)": {
-"fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"fallos": 1,
+"ultimo_ok": "2026-12-27T23:33:52+00:00",
+"error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%28ETA%20OR%20%22kale%20borroka%22%20OR%20borroka%20OR%20abertzale%20OR%20%22ongi%20etorri%22%20OR%20%22ena"
 },
 "gnews-nac:(\"kale borroka\" OR borroka OR sabotaje OR \"ongi etorri\" OR \"cócteles molotov\" OR \"enaltecimiento del terrorismo\") (Euskadi OR \"País Vasco\" OR Bilbao OR Donostia OR \"San Sebastián\" OR Vitoria OR Navarra OR Pamplona)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:(ETA OR \"presos de ETA\") (homenaje OR \"ongi etorri\" OR atentado OR aniversario OR víctimas)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews:(Francia OR francesa OR franceses OR \"chalecos amarillos\") (concentración OR convocatoria OR solidaridad OR manifestación OR protesta) (Santander OR Cantabria)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 },
 "gnews-nac:(solidaridad OR concentración OR convocatoria OR manifestación) (Francia OR \"estudiantes franceses\" OR \"juventud francesa\" OR \"chalecos amarillos\") (Madrid OR Barcelona OR Bilbao OR Oviedo OR Gijón OR Valladolid OR Zaragoza OR Valencia OR Sevilla OR España)": {
 "fallos": 0,
-"ultimo_ok": "2026-12-27T23:33:52+00:00"
+"ultimo_ok": "2026-12-28T03:16:07+00:00"
 }
 },
 "titulos": [
-[
-[
-"alamed",
-"cubier",
-"inaugu",
-"infant",
-"laredo",
-"llano",
-"manuel",
-"parque"
-],
-"2026-12-23T17:29:29+00:00"
-],
-[
-[
-"efecto",
-"mariol",
-"nombra",
-"rector",
-"uimp",
-"urrea"
-],
-"2026-12-23T17:29:29+00:00"
-],
-[
-[
-"acabar",
-"futuro",
-"liz",
-"pasieg",
-"quiere",
-"region"
-],
-"2026-12-23T17:29:29+00:00"
-],
-[
-[
-"730",
-"cierra",
-"condic",
-"ere",
-"mejora",
-"prejub",
-"salida",
-"tecnol"
-],
-"2026-12-23T17:29:29+00:00"
-],
-[
-[
-"adquis",
-"aproba",
-"bce",
-"comple",
-"obtien",
-"ponder",
-"resume",
-"riesgo",
-"semana",
-"webste"
-],
-"2026-12-23T17:29:29+00:00"
-],
-[
-[
-"2027",
-"ajusta",
-"anticr",
-"bankin",
-"colcho",
-"jur",
-"requis"
-],
-"2026-12-23T17:29:29+00:00"
-],
 [
 [
 "000",
@@ -20838,9 +20578,79 @@
 "tve"
 ],
 "2026-12-27T23:33:52+00:00"
+],
+[
+[
+"abre",
+"angel",
+"ano",
+"banda",
+"enero",
+"escena",
+"stanic"
+],
+"2026-12-28T03:16:07+00:00"
+],
+[
+[
+"aticos",
+"calefa",
+"feve",
+"unquer"
+],
+"2026-12-28T03:16:07+00:00"
+],
+[
+[
+"cercan",
+"confir",
+"fecha",
+"llegar",
+"nuevos",
+"trenes",
+"tres"
+],
+"2026-12-28T03:16:07+00:00"
+],
+[
+[
+"2027",
+"asi",
+"disput",
+"elecci",
+"poder",
+"prepar",
+"territ"
+],
+"2026-12-28T03:16:07+00:00"
+],
+[
+[
+"anunci",
+"bangla",
+"conden",
+"diciem",
+"hasina",
+"muerte",
+"pesar",
+"regres"
+],
+"2026-12-28T03:16:07+00:00"
+],
+[
+[
+"angel",
+"blanco",
+"eta",
+"fin",
+"miguel",
+"pelicu",
+"rodaje"
+],
+"2026-12-28T03:16:07+00:00"
 ]
 ],
-"ultimo_item": "2026-12-27T23:33:52+00:00",
+"ultimo_item": "2026-12-28T03:16:07+00:00",
 "ultimo_resumen": "2026-12-27T19:56:45+00:00",
 "pendientes": [
 {
@@ -21121,26 +20931,82 @@
 "ambito": "nacional",
 "ts": "2026-12-27T23:33:52+00:00",
 "alertado": true
+},
+{
+"titulo": "Ángel Stanich abre el año con su banda en Escenario Santander el 2 de enero",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNFZjSEctQk1zWXNBdFU4V1JNVGh2cTlfOU5LR1pJaWs0QmF6UzEzc2N0Q0QyekJOdUc1T3UxMXh1eG1fcUpsZjllMVFtTEszNWR2ZHJObEVleFAzWUtEQzZ3cUFqa05vYU55ZnN2MEpNZmRNUnRkVm45alg2MTlSRVRPVlU0X3hGa1I4VlZSZnVua0o2?oc=5",
+"fuente": "Emisoras Musicales",
+"temas": [
+"otros"
+],
+"prioridad": "baja",
+"ambito": "local",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": false
+},
+{
+"titulo": "1 Áticos con calefacción en FEVE Unquera, Cantabria",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2RGNmJzaTFPRUY5UlNxTzFRN0JnMUxwd2FJRDEyZHF2Q0c3cHdJWjJ6eFd2eDBxdGRmYm14aDFHcFZjMTE0RW1pc1JqYWEtX20tYk5QT0NnWEtCdnlKOS1QTkdWYzROYXNLclEwdWhsZXpDNjVCeG10SC1rX1U5Q1hlVXZsSFlFaVE?oc=5",
+"fuente": "Fotocasa",
+"temas": [
+"otros"
+],
+"prioridad": "baja",
+"ambito": "local",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": false
+},
+{
+"titulo": "Los tres nuevos trenes de Cercanías llegarán a Cantabria sin fecha confirmada",
+"url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSXZuOWpLbGUxVUpvVTV1dEhyS0lYaU5uOERMZV9oTVphY08zZ3ZGNDBXbkE4cjRsbmJlc2dZTEVMVXFNS1dfOG9rTl90RTJrakdqMGo5WGdQNjZzMmxqVVVqRlpYa25SVDRQS3VmeWVfcmtBRFp1SnVpREVqQzlLb3hBUVNrTnVnRFVFQWU4clJMamRCTWlfeWg2RnZvZmxjYVNaMDRORjlLcm4tOUlQbWhnUjFfd2E4NklvN3h5ZHJYV0t4S0otYXROZlBIM3FSeTY3ZGFuUEhMMXhad0RSMjRLRm9WaFI4YjFEcE1BVGRucTA5RkJLQTNQNNIBgAJBVV95cUxNUzRpdU5ORVhhZG9uU1pMay1BNk1DUjJfWVZ5NTJ1WHF4bEZ0bzZJaXg1Y1p4RGlMeThUNGM0VTJON3VzMGhnVmxHbGdqNTlZeDhPOEJyemY0ejJaai1BRlR6OG4tWXBsTTBMVEFBZlU4a0hETFNSWFdEeGQ4Q0ZiZzVOSmJPbVNEMDI3NW4yYXRkUHdkRFdKZk5Ca0ZMYnY1RlVZVmVnYUxPX3JsWjQ1b2F2YzI0emRTQXM4bFdVMzlRcE5kcWxPTi1rOXZwRWJabHBRYldCTlpUZEMtODVaNTV0eDJuYW1lRU5sb3BfRHZQdVIwbWJJcDBrYnpheXFx?oc=5",
+"fuente": "ALERTA El Diario de Cantabria",
+"temas": [
+"otros"
+],
+"prioridad": "baja",
+"ambito": "local",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": false
+},
+{
+"titulo": "Así se prepara Santander para disputar el poder territorial en las elecciones de 2027",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWZuTlFLZXFicnQ4V1RXMklSam82bEtDN0t4SU11QU92WTZVa3ZNMFdINy1KQUZFVEFKVkJJTF9SUWJiWUItVWVYZFl2SGFXVTlXQ0FMbW01YkRNNE5UbEE2SXZWMTl4dlM2Q1BGN3hsWXMwT0Jyeml6WkNLaVlweUFrRmtyWkw5VmVVQUVTX0IzRUtqRlY0VXJaRlIzWld5WmNmcS13QVZsOXJXbjhSQUxKUXNjdw?oc=5",
+"fuente": "Corrillos",
+"temas": [
+"politica"
+],
+"prioridad": "media",
+"ambito": "local",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": false
+},
+{
+"titulo": "Hasina anuncia regreso a Bangladesh el 28 de diciembre a pesar de condena de muerte",
+"url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTnJwdGcyQ0xveUdxQl9JVXBCaFNsaE1hMXhMM2ZoUWM1WXNjX0V2ejlLN1ZnZFlEbkE4cUp1V1ZSdnh3VXZFSnk4MlJzWmRQMTR2MmJjaFBZNjRPc25vS0lIenZSSUVMSF9BZEZuUGdJeEc5TFB1eU5FMl9pY0xUUTlTZWJUMUc3QTN6V25zUG84aWw2LVhtRC1EcDc3X2tqb1BIR3hqT01QNE1yYUlQYndzeHp1NVNrREVLUUVkNGREVHVzY0d2TlR6S0JBSEd3RkRHOXJXWGQxdmRZNnU1YjIwU0Y3OXJkZmfSAe8BQVVfeXFMTkhMeUxEeXJKcjdMWnVGNkIzUE1oekdvMUItdVBoMGQyY0NSOUhJcjZxdU1OWW1WUG91QjY2UXFrUlEwY013SFBzR3ZESnp6SFBCTTlsWER5RzlfQ1h4TzR4d1NNeV9waEJuanhmOGxQOV9Lb1VqaW0wRUpfVFFEWW4tako0aE5SZldHb2I5T0VsbXZjZ3pkME0zWklTb2g1V2Q4eXUyaXJUNzZzZzhRMnlkdGJrZThRNjJ2NlF0N0ZFeHR6a2Y0enRVN1VjQVppQlRRRnV4OUhrYWFqcHR5bEttNER0Q1RwMmJ3NHVxemM?oc=5",
+"fuente": "ALERTA El Diario de Cantabria",
+"temas": [
+"otros"
+],
+"prioridad": "baja",
+"ambito": "local",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": false
+},
+{
+"titulo": "Película Blanco: fin de rodaje sobre Miguel Ángel y ETA",
+"url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93Y1phR0tiUGlWQV9xZUJjMVVveFBGMG9oLWZyR1dCcVl1M3U3WHpPWjIxVkQ2QVNPNGRqaURwLUZZZFd1bjlXb2hZejNNTXZHVHpfcU1Yb0VhUzZONmhZdEdod2N0a00?oc=5",
+"fuente": "Adelante España",
+"temas": [
+"eta_borroka"
+],
+"prioridad": "alta",
+"ambito": "nacional",
+"ts": "2026-12-28T03:16:07+00:00",
+"alertado": true
 }
 ],
 "hist_temas": {
 "otros": [
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
 "2026-12-27T08:14:15+00:00",
 "2026-12-27T08:14:15+00:00",
 "2026-12-27T08:14:15+00:00",
@@ -21213,14 +21079,13 @@
 "2026-12-27T23:33:52+00:00",
 "2026-12-27T23:33:52+00:00",
 "2026-12-27T23:33:52+00:00",
-"2026-12-27T23:33:52+00:00"
+"2026-12-27T23:33:52+00:00",
+"2026-12-28T03:16:07+00:00",
+"2026-12-28T03:16:07+00:00",
+"2026-12-28T03:16:07+00:00",
+"2026-12-28T03:16:07+00:00"
 ],
 "eventos": [
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
-"2026-12-27T01:50:47+00:00",
 "2026-12-27T08:14:15+00:00",
 "2026-12-27T15:26:12+00:00",
 "2026-12-27T15:26:12+00:00",
@@ -21247,7 +21112,8 @@
 "2026-12-27T08:14:15+00:00",
 "2026-12-27T15:26:12+00:00",
 "2026-12-27T15:26:12+00:00",
-"2026-12-27T23:33:52+00:00"
+"2026-12-27T23:33:52+00:00",
+"2026-12-28T03:16:07+00:00"
 ],
 "huelgas": [],
 "emergencias": [
@@ -21277,7 +21143,7 @@
 ],
 "servicios": []
 },
-"ultima_pasada": "28/12 00:34",
+"ultima_pasada": "28/12 04:16",
 "tg_offset": 959138649,
 "pico_avisado": {
 "politica": "2026-12-24T16:38:25+00:00",
